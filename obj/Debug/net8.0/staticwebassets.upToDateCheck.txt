@@ -1,0 +1,33 @@
+wwwroot\assets\images\COPY-IMAGES-HERE.txt
+wwwroot\assets\images\livelihoods-bg.png
+wwwroot\assets\images\overseas-bg.png
+wwwroot\assets\images\rights-bg.png
+wwwroot\assets\svg\government-building.svg
+wwwroot\assets\svg\justice-scale.svg
+wwwroot\assets\svg\plane.svg
+wwwroot\assets\svg\policy-document.svg
+wwwroot\assets\svg\world-map.svg
+wwwroot\css\animations.css
+wwwroot\assets\images\canada.png
+wwwroot\js\cursor.js
+wwwroot\assets\images\overseastudents.png
+wwwroot\js\main.js
+wwwroot\js\smoothScroll.js
+wwwroot\assets\images\fra.png
+wwwroot\assets\images\plane.png
+wwwroot\assets\images\rights.png
+wwwroot\assets\images\vilg.png
+wwwroot\assets\images\Herologo.png
+wwwroot\assets\images\ChatGPT Image Mar 16, 2026, 08_08_25 AM.png
+wwwroot\js\gsapAnimations.js
+wwwroot\assets\images\singapore.png
+wwwroot\assets\images\uk.png
+wwwroot\css\style.css
+wwwroot\overseas-study.html
+wwwroot\js\overseas.js
+wwwroot\css\overseas.css
+wwwroot\assets\images\dream.png
+wwwroot\assets\images\ChatGPT Image Mar 19, 2026, 04_49_28 PM.png
+wwwroot\assets\images\countryuk.png
+wwwroot\assets\images\coutycan.png
+wwwroot\assets\images\imp.png

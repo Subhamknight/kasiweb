@@ -1,0 +1,8 @@
+Place your section background images here:
+
+1. overseas-bg.png  <- Plane/sky world map image (Section 1: Overseas Education)
+2. rights-bg.png    <- Legal/FRA/PESA/NEP illustration (Section 2: Rights & Entitlements)
+3. livelihoods-bg.png <- Village/countryside landscape (Section 3: Livelihoods)
+4. livelihood-illustration.png <- Craft/woman pottery scene (Section 3 illustration)
+
+Rename your images to match the names above, or update css/style.css paths accordingly.

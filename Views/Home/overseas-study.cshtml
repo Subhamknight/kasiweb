@@ -1,0 +1,15 @@
+@{
+    Layout = null;
+}
+
+@inject Microsoft.AspNetCore.Hosting.IWebHostEnvironment WebHostEnvironment
+
+@{
+    var htmlPath = System.IO.Path.Combine(WebHostEnvironment.WebRootPath, "overseas-study.html");
+    var html = System.IO.File.Exists(htmlPath)
+        ? System.IO.File.ReadAllText(htmlPath)
+        : "<!doctype html><html><body><h1>overseas-study.html not found in wwwroot</h1></body></html>";
+}
+
+@Html.Raw(html)
+

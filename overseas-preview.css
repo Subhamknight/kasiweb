@@ -1,0 +1,7 @@
+/* Preview-only overrides for opening exported HTML directly from disk.
+   ASP.NET normally serves /root-assets, but file:// won't. */
+
+.ngo-hero {
+  background-image: url("./assets/images/14ce0740-5c1f-4733-b5f2-f5bf53b88ca7.png") !important;
+}
+

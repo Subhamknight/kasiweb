@@ -1,0 +1,2745 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Kreative Actions & Sustainable Initiatives - Overseas Education Services" />
+  <title>Overseas Education | Kreative Actions & Sustainable Initiatives</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+
+  <!-- Page CSS -->
+  <link rel="stylesheet" href="./wwwroot/css/overseas.css" />
+  <link rel="stylesheet" href="./overseas-preview.css" />
+
+  <style>
+    /* Premium About Overseas Education Section */
+    .about-overseas-section {
+      position: relative;
+      z-index: 0;
+      padding: 80px 0;
+      background: linear-gradient(135deg, rgba(234, 245, 255, 0.32) 0%, rgba(255, 255, 255, 0.65) 45%, rgba(231, 255, 242, 0.26) 100%);
+      overflow: hidden;
+    }
+
+    /* Subtle blurred plane background */
+    .about-overseas-section::before {
+      content: "";
+      position: absolute;
+      top: -140px;
+      right: -110px;
+      width: 520px;
+      height: 520px;
+      background: url("./wwwroot/assets/images/plane.png") no-repeat center / contain;
+      filter: blur(14px);
+      opacity: 0.22;
+      transform: rotate(10deg);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    /* Soft blur overlay for a premium NGO look */
+    .about-overseas-section::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(246, 239, 226, 0.22);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .about-overseas-shell {
+      position: relative;
+      z-index: 1;
+      background: rgba(255, 255, 255, 0.93);
+      border: 1px solid rgba(16, 24, 40, 0.08);
+      border-radius: 18px;
+      box-shadow: 0 10px 28px rgba(2, 6, 23, 0.08);
+      padding: 36px 34px;
+    }
+
+    .about-kicker {
+      font-weight: 700;
+      color: #1565c0;
+      letter-spacing: 0.01em;
+      font-size: 0.95rem;
+      margin-bottom: 8px;
+    }
+
+    .about-title {
+      font-family: "Poppins", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      font-weight: 900;
+      color: #0f172a;
+      margin: 0 0 10px;
+      line-height: 1.15;
+      font-size: clamp(1.7rem, 2.2vw, 2.2rem);
+    }
+
+    .about-subtitle {
+      font-family: "Poppins", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      font-weight: 800;
+      color: #2e7d32;
+      margin: 0 0 14px;
+      font-size: 1.1rem;
+    }
+
+    .about-paragraph {
+      color: rgba(15, 23, 42, 0.78);
+      line-height: 1.9;
+      margin: 0 0 22px;
+      max-width: 62ch;
+    }
+
+    /* Feature cards */
+    .about-feature-card {
+      height: 100%;
+      border-radius: 18px;
+      background: #ffffff;
+      border: 1px solid rgba(16, 24, 40, 0.08);
+      box-shadow: 0 10px 30px rgba(2, 6, 23, 0.06);
+      padding: 22px 18px;
+      transition: transform 220ms ease, box-shadow 220ms ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .about-feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 44px rgba(2, 6, 23, 0.10);
+    }
+
+    .about-feature-card__icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.65rem;
+      margin-bottom: 14px;
+      border: 1px solid transparent;
+    }
+
+    .about-feature-card--vision .about-feature-card__icon {
+      background: rgba(46, 125, 50, 0.12);
+      color: #2e7d32;
+      border-color: rgba(46, 125, 50, 0.22);
+    }
+
+    .about-feature-card--mission .about-feature-card__icon {
+      background: rgba(21, 101, 192, 0.12);
+      color: #1565c0;
+      border-color: rgba(21, 101, 192, 0.22);
+    }
+
+    .about-feature-card__title {
+      font-family: "Poppins", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      font-weight: 900;
+      color: #0f172a;
+      margin: 0 0 10px;
+      font-size: 1.1rem;
+    }
+
+    .about-feature-card__text {
+      color: rgba(15, 23, 42, 0.76);
+      line-height: 1.85;
+      margin: 0;
+    }
+
+    .about-mission-list {
+      margin: 0;
+      padding-left: 18px;
+      color: rgba(15, 23, 42, 0.78);
+      line-height: 1.8;
+    }
+
+    .about-mission-list li {
+      margin: 6px 0;
+    }
+
+    /* Goal text */
+    .about-goal-text {
+      margin: 22px 0 20px;
+      color: rgba(15, 23, 42, 0.82);
+      line-height: 1.85;
+      font-weight: 600;
+    }
+
+    /* Stats */
+    .about-stat-card {
+      height: 100%;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(16, 24, 40, 0.08);
+      box-shadow: 0 12px 30px rgba(2, 6, 23, 0.05);
+      padding: 16px 14px;
+      transition: transform 220ms ease, box-shadow 220ms ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .about-stat-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 44px rgba(2, 6, 23, 0.09);
+    }
+
+    .about-stat-card__value {
+      font-family: "Poppins", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      font-weight: 950;
+      color: #0f172a;
+      font-size: 1.55rem;
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    .about-stat-card__label {
+      color: rgba(15, 23, 42, 0.70);
+      font-weight: 700;
+      line-height: 1.35;
+      font-size: 0.95rem;
+    }
+
+    /* Right side image & buttons */
+  .about-image-column {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+    .about-image-card {
+      border-radius: 18px;
+      overflow: hidden;
+      height: 76%;
+      background: #ffffff;
+      box-shadow: 0 16px 40px rgba(2, 6, 23, 0.10);
+      border: 1px solid rgba(16, 24, 40, 0.08);
+    }
+
+    .about-image-card img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-image-actions {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .about-btn {
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      border-radius: 999px;
+      padding: 12px 16px;
+      font-weight: 900;
+      letter-spacing: 0.01em;
+      transition: transform 220ms ease, box-shadow 220ms ease, background 220ms ease, border-color 220ms ease;
+      font-family: "Poppins", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    .about-btn--primary {
+      color: #ffffff;
+      background: linear-gradient(180deg, rgba(46, 125, 50, 1), rgba(46, 125, 50, 0.72));
+      box-shadow: 0 14px 36px rgba(46, 125, 50, 0.22);
+    }
+
+    .about-btn--primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 18px 46px rgba(46, 125, 50, 0.28);
+    }
+
+    .about-btn--outline {
+      color: #1565c0;
+      background: rgba(255, 255, 255, 0.65);
+      border: 2px solid rgba(21, 101, 192, 0.55);
+    }
+
+    .about-btn--outline:hover {
+      transform: translateY(-3px);
+      border-color: rgba(21, 101, 192, 0.85);
+      box-shadow: 0 14px 36px rgba(21, 101, 192, 0.12);
+    }
+
+    @media (max-width: 991px) {
+      .about-overseas-shell {
+        padding: 26px 18px;
+      }
+
+      .about-image-card img {
+        height: 280px;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .about-stat-card__value {
+        font-size: 1.35rem;
+      }
+    }
+
+    /* ===== Our Global Education Partners Section ===== */
+    .partners-section {
+      position: relative;
+      padding: 80px 0;
+      overflow: hidden;
+      background: #f4f8fb;
+    }
+
+    .partners-section__bg {
+      position: absolute;
+      inset: 0;
+      background-image: url("./wwwroot/assets/images/ChatGPT%20Image%20Mar%2019%2C%202026%2C%2004_49_28%20PM.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    .partners-section__bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(160deg, rgba(234, 245, 255, 0.65) 0%, rgba(255, 255, 255, 0.55) 45%, rgba(232, 245, 253, 0.6) 100%);
+      pointer-events: none;
+    }
+
+    .partners-section .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    .partners-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .partners-header__title {
+      font-family: "Poppins", system-ui, sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.85rem, 2.8vw, 2.5rem);
+      color: #0f172a;
+      margin: 0 0 12px;
+    }
+
+    .partners-header__subtitle {
+      font-size: 1.05rem;
+      color: rgba(15, 23, 42, 0.72);
+      max-width: 560px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* Country cards carousel */
+    .partners-carousel {
+      --partners-per-view: 1;
+      position: relative;
+      margin-bottom: 56px;
+      overflow: hidden;
+    }
+
+    @media (min-width: 768px) {
+      .partners-carousel {
+        --partners-per-view: 2;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .partners-carousel {
+        --partners-per-view: 3;
+      }
+    }
+
+    .partners-carousel__inner {
+      display: flex;
+      transition: transform 0.45s ease;
+      will-change: transform;
+    }
+
+    .partners-carousel__slide {
+      flex: 0 0 calc(100% / var(--partners-per-view));
+      box-sizing: border-box;
+      padding: 0 10px;
+    }
+
+    .partners-country-card {
+      height: 100%;
+      background: #fff;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 12px 36px rgba(2, 6, 23, 0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .partners-country-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 48px rgba(2, 6, 23, 0.12);
+    }
+
+    .partners-country-card__img-wrap {
+      position: relative;
+      height: 200px;
+      overflow: hidden;
+    }
+
+    /* Only the background (campus) image fills the area; flag is a small overlay */
+    .partners-country-card__img-wrap > img:not(.partners-country-card__flag) {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .partners-country-card__img-wrap::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.5) 0%, transparent 50%);
+      pointer-events: none;
+    }
+
+    .partners-country-card__flag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      width: 28px;
+      height: 20px;
+      object-fit: cover;
+      border-radius: 3px;
+      z-index: 1;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    .partners-country-card__body {
+      padding: 22px 20px 24px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .partners-country-card__title {
+      font-family: "Poppins", system-ui, sans-serif;
+      font-weight: 800;
+      font-size: 1.35rem;
+      color: #0f172a;
+      margin: 0 0 10px;
+    }
+
+    .partners-country-card__title strong {
+      color: #2E7D32;
+    }
+
+    .partners-country-card--uk .partners-country-card__title strong {
+      color: #1565C0;
+    }
+
+    .partners-country-card__desc {
+      font-size: 0.95rem;
+      color: rgba(15, 23, 42, 0.78);
+      line-height: 1.7;
+      margin: 0 0 14px;
+    }
+
+    .partners-country-card__fields {
+      font-size: 0.88rem;
+      color: rgba(15, 23, 42, 0.7);
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+
+    .partners-country-card__list {
+      list-style: none;
+      margin: 0 0 18px;
+      padding: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 12px;
+    }
+
+    .partners-country-card__list li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: rgba(15, 23, 42, 0.85);
+    }
+
+    .partners-country-card__list li i {
+      color: #2E7D32;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+    }
+
+    .partners-country-card--uk .partners-country-card__list li i {
+      color: #1565C0;
+    }
+
+    .partners-country-card__btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: auto;
+      padding: 12px 20px;
+      border-radius: 999px;
+      font-family: "Poppins", system-ui, sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .partners-country-card__btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .partners-country-card__btn--canada {
+      background: linear-gradient(180deg, #43A047, #2E7D32);
+      color: #fff;
+      box-shadow: 0 8px 24px rgba(46, 125, 50, 0.3);
+    }
+
+    .partners-country-card__btn--uk {
+      background: linear-gradient(180deg, #42A5F5, #1565C0);
+      color: #fff;
+      box-shadow: 0 8px 24px rgba(21, 101, 192, 0.3);
+    }
+
+    /* Coming Soon card – same height as country cards */
+    .partners-coming-card {
+      width: 100%;
+      height: 100%;
+      min-height: 420px;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 12px 36px rgba(2, 6, 23, 0.08);
+      padding: 40px 24px;
+      text-align: center;
+      position: relative;
+      border: 2px dashed rgba(15, 23, 42, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .partners-coming-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 48px rgba(2, 6, 23, 0.12);
+    }
+
+    .partners-coming-card__overlay {
+      font-family: "Poppins", system-ui, sans-serif;
+      font-weight: 800;
+      font-size: 1.35rem;
+      color: rgba(15, 23, 42, 0.5);
+      margin: 0;
+    }
+
+    .partners-carousel__nav {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .partners-carousel__btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      border: 1px solid rgba(21, 101, 192, 0.35);
+      background: #ffffff;
+      color: #1565C0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, color 0.2s ease, background 0.2s ease;
+      cursor: pointer;
+    }
+
+    .partners-carousel__btn:hover {
+      transform: translateY(-2px);
+      background: #1565C0;
+      color: #ffffff;
+      box-shadow: 0 10px 20px rgba(21, 101, 192, 0.25);
+    }
+
+    .partners-carousel__dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .partners-carousel__dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: 0;
+      background: rgba(21, 101, 192, 0.26);
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .partners-carousel__dot.is-active {
+      transform: scale(1.2);
+      background: #1565C0;
+    }
+
+    /* Partner Universities */
+    .partners-universities {
+      margin-bottom: 56px;
+    }
+
+    .partners-universities__title {
+      font-family: "Poppins", system-ui, sans-serif;
+      font-weight: 800;
+      font-size: 1.5rem;
+      color: #0f172a;
+      margin: 0 0 24px;
+      text-align: center;
+    }
+
+    .partners-uni-card {
+      background: #fff;
+      border-radius: 18px;
+      padding: 24px 22px;
+      box-shadow: 0 10px 30px rgba(2, 6, 23, 0.06);
+      border: 1px solid rgba(16, 24, 40, 0.06);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      height: 100%;
+    }
+
+    .partners-uni-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(2, 6, 23, 0.08);
+    }
+
+    .partners-uni-card__heading {
+      font-family: "Poppins", system-ui, sans-serif;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: #0f172a;
+      margin: 0 0 16px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid rgba(46, 125, 50, 0.2);
+    }
+
+    .partners-uni-card--uk .partners-uni-card__heading {
+      border-bottom-color: rgba(21, 101, 192, 0.2);
+    }
+
+    .partners-uni-card ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .partners-uni-card li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 0;
+      font-size: 0.95rem;
+      color: rgba(15, 23, 42, 0.85);
+      transition: color 0.2s;
+    }
+
+    .partners-uni-card li:hover {
+      color: #1565C0;
+    }
+
+    .partners-uni-card li i {
+      color: #2E7D32;
+      font-size: 0.9rem;
+      flex-shrink: 0;
+    }
+
+    .partners-uni-card--uk li i {
+      color: #1565C0;
+    }
+
+    /* Trust metrics */
+    .partners-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    @media (max-width: 991px) {
+      .partners-stats {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 576px) {
+      .partners-stats {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .partners-stat-card {
+      background: #fff;
+      border-radius: 18px;
+      padding: 20px 16px;
+      box-shadow: 0 10px 30px rgba(2, 6, 23, 0.06);
+      border: 1px solid rgba(16, 24, 40, 0.06);
+      text-align: center;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .partners-stat-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(2, 6, 23, 0.08);
+    }
+
+    .partners-stat-card__icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 10px;
+      font-size: 1.2rem;
+    }
+
+    .partners-stat-card__icon--green { background: rgba(46, 125, 50, 0.12); color: #2E7D32; }
+    .partners-stat-card__icon--orange { background: rgba(255, 111, 0, 0.12); color: #FF6F00; }
+    .partners-stat-card__icon--blue { background: rgba(21, 101, 192, 0.12); color: #1565C0; }
+    .partners-stat-card__icon--teal { background: rgba(0, 150, 136, 0.12); color: #00897B; }
+
+    .partners-stat-card__value {
+      font-family: "Poppins", system-ui, sans-serif;
+      font-weight: 900;
+      font-size: 1.6rem;
+      color: #0f172a;
+      margin-bottom: 4px;
+    }
+
+    .partners-stat-card__label {
+      font-size: 0.9rem;
+      color: rgba(15, 23, 42, 0.7);
+      font-weight: 600;
+    }
+
+    /* =========================
+       Impact Section (Premium)
+    ========================= */
+    .impact-section {
+      position: relative;
+      padding: 90px 0;
+      background: linear-gradient(135deg, #eaf5ff 0%, #ffffff 55%, #e7fff2 100%);
+      overflow: hidden;
+    }
+
+    .impact-section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url("./wwwroot/assets/svg/world-map.svg");
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: 980px auto;
+      opacity: 0.08;
+      pointer-events: none;
+    }
+
+    .impact-header {
+      margin-bottom: 46px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .impact-title {
+      font-family: "Poppins", system-ui, sans-serif;
+      font-weight: 900;
+      color: #0f172a;
+      margin: 0 0 10px;
+      font-size: clamp(2.05rem, 3.2vw, 2.8rem);
+    }
+
+    .impact-subtitle {
+      margin: 0;
+      color: rgba(15, 23, 42, 0.72);
+      font-size: 1.05rem;
+      line-height: 1.7;
+      max-width: 720px;
+      margin-left: auto;
+      margin-right: auto;
+      padding: 0 1rem;
+    }
+
+    .impact-glass-card {
+      height: 100%;
+      border-radius: 18px;
+      padding: 28px 24px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(16, 24, 40, 0.08);
+      box-shadow: 0 12px 30px rgba(2, 6, 23, 0.06);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      position: relative;
+      overflow: hidden;
+      transition: transform 240ms ease, box-shadow 240ms ease;
+    }
+
+    .impact-glass-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 44px rgba(2, 6, 23, 0.10);
+    }
+
+    .impact-card-title {
+      font-family: "Poppins", system-ui, sans-serif;
+      font-weight: 900;
+      color: #0f172a;
+      margin: 0 0 14px;
+      font-size: 1.35rem;
+    }
+
+    .impact-card-text {
+      color: rgba(15, 23, 42, 0.78);
+      line-height: 1.9;
+      margin: 0 0 18px;
+      font-weight: 600;
+    }
+
+    .impact-checklist {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .impact-checklist li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      color: rgba(15, 23, 42, 0.86);
+      font-weight: 650;
+      line-height: 1.55;
+    }
+
+    .impact-checklist i {
+      color: #2E7D32;
+      font-size: 1.12rem;
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+
+    .impact-glass-card--blue .impact-checklist i {
+      color: #1565C0;
+    }
+
+    .impact-image-card {
+      height: 100%;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 14px 40px rgba(2, 6, 23, 0.08);
+      border: 1px solid rgba(16, 24, 40, 0.08);
+      background: rgba(255, 255, 255, 0.65);
+    }
+
+    .impact-image-card img {
+      width: 100%;
+      height: 100%;
+      min-height: 320px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .impact-stories {
+      position: relative;
+      z-index: 1;
+    }
+
+    .impact-stories-header {
+      margin-bottom: 22px;
+    }
+
+    .impact-stories-title {
+      font-family: "Poppins", system-ui, sans-serif;
+      font-weight: 900;
+      font-size: 1.65rem;
+      color: #0f172a;
+      margin: 0;
+    }
+
+    .impact-stories-carousel {
+      --impact-per-view: 1;
+      position: relative;
+      padding: 0 46px;
+    }
+
+    @media (min-width: 768px) {
+      .impact-stories-carousel {
+        --impact-per-view: 2;
+        padding: 0 56px;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .impact-stories-carousel {
+        --impact-per-view: 3;
+        padding: 0 64px;
+      }
+    }
+
+    .impact-stories-carousel__viewport {
+      overflow: hidden;
+      border-radius: 18px;
+    }
+
+    .impact-stories-carousel__track {
+      display: flex;
+      transition: transform 550ms ease;
+      will-change: transform;
+    }
+
+    .impact-story-slide {
+      flex: 0 0 calc(100% / var(--impact-per-view));
+      padding: 0 10px;
+      box-sizing: border-box;
+    }
+
+    .impact-story-card {
+      height: 100%;
+      background: rgba(255, 255, 255, 0.74);
+      border: 1px solid rgba(16, 24, 40, 0.08);
+      border-radius: 16px;
+      box-shadow: 0 12px 30px rgba(2, 6, 23, 0.06);
+      padding: 18px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 240ms ease, box-shadow 240ms ease;
+    }
+
+    .impact-story-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 44px rgba(2, 6, 23, 0.10);
+    }
+
+    .impact-story-quote {
+      color: #FF6F00;
+      font-size: 1.4rem;
+      line-height: 1;
+    }
+
+    .impact-story-person {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .impact-story-photo {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid rgba(46, 125, 50, 0.14);
+      flex-shrink: 0;
+    }
+
+    .impact-story-name {
+      font-weight: 900;
+      font-family: "Poppins", system-ui, sans-serif;
+      color: #0f172a;
+      font-size: 1.05rem;
+      margin-bottom: 2px;
+    }
+
+    .impact-story-country {
+      color: rgba(15, 23, 42, 0.70);
+      font-weight: 750;
+      font-size: 0.92rem;
+    }
+
+    .impact-story-testimonial {
+      margin: 0;
+      color: rgba(15, 23, 42, 0.78);
+      line-height: 1.8;
+      font-weight: 600;
+    }
+
+    .impact-stories-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(16, 24, 40, 0.10);
+      box-shadow: 0 10px 26px rgba(2, 6, 23, 0.08);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 200ms ease, background 200ms ease, border-color 200ms ease;
+      z-index: 2;
+    }
+
+    .impact-stories-arrow:hover {
+      transform: translateY(-50%) translateY(-2px);
+      border-color: rgba(21, 101, 192, 0.35);
+      background: rgba(255, 255, 255, 0.95);
+    }
+
+    .impact-stories-arrow--prev {
+      left: 14px;
+    }
+
+    .impact-stories-arrow--next {
+      right: 14px;
+    }
+
+    .impact-stories-dots {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .impact-stories-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: 0;
+      background: rgba(21, 101, 192, 0.28);
+      cursor: pointer;
+      transition: transform 200ms ease, background 200ms ease;
+    }
+
+    .impact-stories-dot.is-active {
+      background: #1565C0;
+      transform: scale(1.2);
+    }
+
+    /* =========================
+       Study Abroad Support Process (Premium)
+    ========================= */
+    .support-process-section {
+      position: relative;
+      padding: 100px 0;
+      background: linear-gradient(135deg, #F4F8FB, #EAF3FF, #F8FBF6);
+      overflow: hidden;
+    }
+
+    .support-process-section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url("./wwwroot/assets/svg/world-map.svg");
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: 1200px auto;
+      opacity: 0.08;
+      pointer-events: none;
+    }
+
+    .support-process-shell {
+      position: relative;
+      z-index: 1;
+    }
+
+    .support-kicker {
+      font-weight: 800;
+      color: #1565C0;
+      letter-spacing: 0.02em;
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+    }
+
+    .support-title {
+      font-family: "Poppins", system-ui, sans-serif;
+      font-weight: 700;
+      color: #0B2C4A;
+      margin: 0 0 10px;
+      font-size: clamp(1.8rem, 2.3vw, 2.3rem);
+    }
+
+    .support-subtitle {
+      color: rgba(11, 44, 74, 0.82);
+      font-weight: 400;
+      line-height: 1.8;
+      margin: 0 0 16px;
+      max-width: 640px;
+    }
+
+    /* Left: service cards */
+    .support-services-grid {
+      margin-top: 10px;
+    }
+
+    .support-service-card {
+      height: 100%;
+      background: rgba(255, 255, 255, 0.75);
+      border: 1px solid rgba(21, 101, 192, 0.10);
+      border-radius: 16px;
+      padding: 16px;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 10px 26px rgba(2, 6, 23, 0.06);
+      transition: transform 220ms ease, box-shadow 220ms ease;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .support-service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 46px rgba(2, 6, 23, 0.10);
+    }
+
+    .support-service-card__icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      background: #E3F2FD;
+      color: #1565C0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 1.05rem;
+    }
+
+    .support-service-card__title {
+      font-family: "Poppins", system-ui, sans-serif;
+      font-weight: 700;
+      color: #0B2C4A;
+      line-height: 1.3;
+      font-size: 0.98rem;
+      flex: 1;
+    }
+
+    .support-service-card__arrow {
+      color: rgba(21, 101, 192, 0.85);
+      font-size: 0.95rem;
+      transition: transform 220ms ease;
+      flex-shrink: 0;
+    }
+
+    .support-service-card:hover .support-service-card__arrow {
+      transform: translateX(3px);
+    }
+
+    .support-cta {
+      margin-top: 22px;
+    }
+
+    .support-cta__text {
+      margin: 0 0 12px;
+      color: rgba(11, 44, 74, 0.82);
+      font-weight: 500;
+      line-height: 1.7;
+    }
+
+    .support-cta__btn {
+      position: relative;
+      overflow: hidden;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 22px;
+      border-radius: 30px;
+      background: linear-gradient(135deg, #E53935, #FF7043);
+      color: #ffffff;
+      font-family: "Poppins", system-ui, sans-serif;
+      font-weight: 700;
+      border: 1px solid rgba(229, 57, 53, 0.25);
+      box-shadow: 0 14px 38px rgba(229, 57, 53, 0.20);
+      transition: transform 220ms ease, box-shadow 220ms ease, filter 220ms ease;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .support-cta__btn::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(255, 255, 255, 0.22);
+      transform: translateX(-120%);
+      transition: transform 600ms ease;
+      pointer-events: none;
+    }
+
+    .support-cta__btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 0 7px rgba(229, 57, 53, 0.12), 0 18px 50px rgba(229, 57, 53, 0.28);
+      filter: saturate(1.05);
+    }
+
+    .support-cta__btn:hover::after {
+      transform: translateX(120%);
+    }
+
+    /* Right: workflow timeline */
+    .support-workflow {
+      position: relative;
+      z-index: 1;
+    }
+
+    .support-workflow__title {
+      font-family: "Poppins", system-ui, sans-serif;
+      font-weight: 800;
+      color: #0B2C4A;
+      margin: 0 0 16px;
+      font-size: 1.6rem;
+    }
+
+    .support-steps {
+      position: relative;
+      padding-left: 66px; /* space for number circles + line */
+    }
+
+    .support-steps::before {
+      content: "";
+      position: absolute;
+      left: 22px;
+      top: 16px;
+      bottom: 16px;
+      width: 2px;
+      background: #D6E4F0;
+      transform: scaleY(0);
+      transform-origin: top;
+      opacity: 0;
+      transition: transform 700ms ease, opacity 700ms ease;
+    }
+
+    .support-steps.is-visible::before {
+      transform: scaleY(1);
+      opacity: 1;
+    }
+
+    .support-step-card {
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(16, 24, 40, 0.08);
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: 0 10px 26px rgba(2, 6, 23, 0.06);
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      transition: transform 220ms ease, box-shadow 220ms ease;
+      margin-bottom: 14px;
+      position: relative;
+    }
+
+    .support-step-card:last-child {
+      margin-bottom: 0;
+    }
+
+    .support-step-card:hover {
+      transform: translateX(8px);
+      box-shadow: 0 18px 46px rgba(2, 6, 23, 0.10);
+    }
+
+    .support-step-card__num {
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      background: #1565C0;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-family: "Poppins", system-ui, sans-serif;
+      flex-shrink: 0;
+    }
+
+    .support-step-card__title {
+      font-family: "Poppins", system-ui, sans-serif;
+      font-weight: 800;
+      color: #0B2C4A;
+      margin-bottom: 6px;
+      line-height: 1.3;
+      font-size: 1.02rem;
+    }
+
+    .support-step-card__desc {
+      color: rgba(11, 44, 74, 0.78);
+      font-weight: 400;
+      line-height: 1.7;
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    /* Navbar: Avail free Counselling */
+    .nav-counselling-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #FF7043, #E53935);
+      color: #ffffff !important;
+      font-family: "Poppins", system-ui, sans-serif;
+      font-weight: 800;
+      font-size: 0.9rem;
+      text-decoration: none;
+      border: 1px solid rgba(229, 57, 53, 0.25);
+      box-shadow: 0 10px 26px rgba(229, 57, 53, 0.22);
+      transition: transform 200ms ease, box-shadow 200ms ease, filter 200ms ease;
+      white-space: nowrap;
+    }
+
+    .nav-counselling-btn:hover {
+      transform: translateY(-2px);
+      filter: saturate(1.05);
+      box-shadow: 0 14px 34px rgba(229, 57, 53, 0.28);
+      color: #ffffff !important;
+    }
+
+    /* =========================
+       Contact Us (Counselling registration)
+    ========================= */
+    .contact-us-section {
+      position: relative;
+      padding: 100px 0;
+      background: linear-gradient(135deg, #F4F8FB, #EAF3F6);
+      overflow: hidden;
+    }
+
+    .contact-us-section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url("./wwwroot/assets/svg/world-map.svg");
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: 1200px auto;
+      opacity: 0.08;
+      pointer-events: none;
+    }
+
+    .contact-us-shell {
+      position: relative;
+      z-index: 1;
+    }
+
+    .contact-form-card {
+      background: rgba(255, 255, 255, 0.75);
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      padding: 30px;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+    }
+
+    .contact-form-title {
+      font-family: "Poppins", system-ui, sans-serif;
+      font-weight: 800;
+      color: #0B2C4A;
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+    }
+
+    .contact-form-lead {
+      margin: 0 0 22px;
+      color: rgba(11, 44, 74, 0.78);
+      line-height: 1.8;
+      font-weight: 400;
+    }
+
+    .contact-form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    @media (max-width: 767px) {
+      .contact-form-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .contact-form-grid .field--full {
+      grid-column: 1 / -1;
+    }
+
+    .field {
+      position: relative;
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      height: 50px;
+      border-radius: 10px;
+      border: 1px solid rgba(15, 23, 42, 0.16);
+      background: rgba(255, 255, 255, 0.9);
+      padding: 0 14px;
+      outline: none;
+      font-weight: 500;
+      color: #0B2C4A;
+      transition: border-color 180ms ease, box-shadow 180ms ease;
+    }
+
+    .field input:disabled {
+      background: rgba(21, 101, 192, 0.08);
+      color: #1565C0;
+      font-weight: 700;
+      cursor: not-allowed;
+    }
+
+    .field select {
+      padding-top: 8px;
+    }
+
+    .field input:focus,
+    .field select:focus {
+      border-color: rgba(21, 101, 192, 0.55);
+      box-shadow: 0 0 0 4px rgba(21, 101, 192, 0.14);
+    }
+
+    .field label {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: rgba(11, 44, 74, 0.62);
+      font-weight: 600;
+      font-size: 0.9rem;
+      pointer-events: none;
+      transition: transform 160ms ease, color 160ms ease, font-size 160ms ease, top 160ms ease;
+      padding: 0 6px;
+    }
+
+    .field input:not(:placeholder-shown) + label,
+    .field select:focus + label,
+    .field input:focus + label {
+      top: 8px;
+      transform: translateY(0);
+      font-size: 0.82rem;
+      color: rgba(21, 101, 192, 0.9);
+    }
+
+    .field input::placeholder {
+      color: transparent;
+    }
+
+    .field.has-value label {
+      top: 8px;
+      transform: translateY(0);
+      font-size: 0.82rem;
+      color: rgba(21, 101, 192, 0.9);
+    }
+
+    .field-error {
+      margin-top: 8px;
+      min-height: 18px;
+      color: #E53935;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .contact-submit-wrap {
+      margin-top: 20px;
+    }
+
+    .contact-submit-btn {
+      height: 48px;
+      border-radius: 30px;
+      padding: 0 28px;
+      font-weight: 800;
+      font-family: "Poppins", system-ui, sans-serif;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      color: #fff;
+      background: linear-gradient(135deg, #1565C0, #1976D2);
+      box-shadow: 0 18px 50px rgba(25, 118, 210, 0.22);
+      transition: transform 220ms ease, box-shadow 220ms ease, filter 220ms ease;
+    }
+
+    .contact-submit-btn:hover {
+      transform: translateY(-2px);
+      filter: saturate(1.05);
+      box-shadow: 0 22px 64px rgba(25, 118, 210, 0.28);
+    }
+
+    .contact-illus-card {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.65);
+      border: 1px solid rgba(16, 24, 40, 0.06);
+      box-shadow: 0 16px 40px rgba(2, 6, 23, 0.08);
+      padding: 22px;
+      height: 90.5%;
+      min-height: 520px;
+    }
+
+    .contact-illus-shape--green {
+      position: absolute;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: rgba(46, 125, 50, 0.14);
+      top: -100px;
+      left: -90px;
+      z-index: 0;
+    }
+
+    .contact-illus-shape--blue {
+      position: absolute;
+      width: 220px;
+      height: 180px;
+      border-radius: 60px;
+      background: rgba(21, 101, 192, 0.16);
+      bottom: -60px;
+      right: -70px;
+      z-index: 0;
+      transform: rotate(-10deg);
+    }
+
+    .contact-illus-shape--orange {
+      position: absolute;
+      width: 70px;
+      height: 70px;
+      border-radius: 14px;
+      background: rgba(255, 111, 0, 0.2);
+      top: 80px;
+      right: 70px;
+      z-index: 0;
+      transform: rotate(10deg);
+    }
+
+    .contact-illus-media {
+      position: relative;
+      z-index: 1;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .contact-illus-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: 0 16px 42px rgba(2, 6, 23, 0.10);
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      background: #fff;
+    }
+
+    .contact-success-card {
+      display: none;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(46, 125, 50, 0.14);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    .contact-success-card.is-visible {
+      display: block;
+    }
+
+    .contact-success-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 999px;
+      background: rgba(46, 125, 50, 0.14);
+      color: #2E7D32;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      margin-bottom: 14px;
+    }
+
+    .contact-success-title {
+      font-family: "Poppins", system-ui, sans-serif;
+      font-weight: 900;
+      margin: 0 0 6px;
+      color: #0B2C4A;
+      font-size: 1.8rem;
+    }
+
+    .contact-success-text {
+      margin: 0 0 18px;
+      color: rgba(11, 44, 74, 0.8);
+      line-height: 1.8;
+      font-weight: 500;
+    }
+
+    .contact-success-home {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 48px;
+      padding: 0 22px;
+      border-radius: 30px;
+      border: 2px solid rgba(21, 101, 192, 0.4);
+      color: #1565C0;
+      font-weight: 800;
+      text-decoration: none;
+      font-family: "Poppins", system-ui, sans-serif;
+      transition: background 200ms ease, transform 200ms ease;
+    }
+
+    .contact-success-home:hover {
+      background: rgba(21, 101, 192, 0.08);
+      transform: translateY(-2px);
+      color: #1565C0;
+    }
+  </style>
+</head>
+
+<body id="overseasPage">
+  <!-- Transparent/glass navbar -->
+  <header class="ngo-navbar" id="ngoNavbar">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#home" aria-label="Kreative Actions Home">
+          <img class="brand-logo" src="./wwwroot/assets/images/Herologo.png" alt="Kreative Actions & Sustainable Initiatives logo" />
+          <span class="brand-text">Kreative Actions &amp; Sustainable Initiatives</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#ngoNavMenu" aria-controls="ngoNavMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="ngoNavMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#partners">Partners</a></li>
+            <li class="nav-item"><a class="nav-link" href="#impact">Impact</a></li>
+            <li class="nav-item"><a class="nav-link" href="#reports">Reports</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+            <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+              <a class="nav-counselling-btn" href="#contact">Avail free Counselling</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="ngo-hero" id="home">
+      <div class="container h-100">
+        <div class="row align-items-center g-4 h-100">
+          <!-- Left: copy -->
+          <div class="col-lg-6">
+            <div class="hero-left">
+              <div class="reveal reveal--fade-up">
+                <h1 class="hero-title">Education &amp; Global Opportunities</h1>
+              </div>
+              <div class="reveal reveal--fade-up reveal--delay-1">
+                <p class="hero-subtitle">
+                  Empowering youth through education, scholarships, and international learning opportunities.
+                </p>
+              </div>
+
+              <div class="reveal reveal--fade-up reveal--delay-2 hero-actions">
+                <a href="#services" class="btn-ngo btn-ngo--primary">
+                  Explore Programs <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn-ngo btn-ngo--secondary">
+                  Avail free Counselling <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: intentionally empty (hero image moved to background) -->
+          <div class="col-lg-6 d-none d-lg-block" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Counters (just below hero) -->
+    <section class="ngo-counters" aria-label="Program impact counters">
+      <div class="container">
+        <div class="ngo-counters__inner reveal reveal--fade-in">
+          <div class="ngo-counter">
+            <div class="ngo-counter__icon ngo-counter__icon--green" aria-hidden="true">
+              <i class="fa-solid fa-users"></i>
+            </div>
+            <div class="ngo-counter__value" data-value="500" data-suffix="+">0</div>
+            <div class="ngo-counter__label">Students Guided</div>
+          </div>
+
+          <div class="ngo-counter">
+            <div class="ngo-counter__icon ngo-counter__icon--orange" aria-hidden="true">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="ngo-counter__value" data-value="120" data-suffix="+">0</div>
+            <div class="ngo-counter__label">Scholarship Support</div>
+          </div>
+
+          <div class="ngo-counter">
+            <div class="ngo-counter__icon ngo-counter__icon--blue" aria-hidden="true">
+              <i class="fa-solid fa-globe"></i>
+            </div>
+            <div class="ngo-counter__value" data-value="8" data-suffix="+">0</div>
+            <div class="ngo-counter__label">Countries Connected</div>
+          </div>
+
+          <div class="ngo-counter">
+            <div class="ngo-counter__icon ngo-counter__icon--green2" aria-hidden="true">
+              <i class="fa-solid fa-chalkboard-user"></i>
+            </div>
+            <div class="ngo-counter__value" data-value="50" data-suffix="+">0</div>
+            <div class="ngo-counter__label">Workshops Conducted</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SVG wave divider -->
+    <div class="wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,90 1440,60 L1440,120 L0,120 Z"></path>
+      </svg>
+    </div>
+
+    <!-- Services -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-header text-center reveal reveal--fade-up">
+          <h2 class="section-title">Our Education Services</h2>
+          <p class="section-lead">Guidance that supports every step of your study abroad journey.</p>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="service-card reveal" data-card>
+              <div class="service-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-bullseye"></i>
+              </div>
+              <h3 class="service-card__title">Career Counseling</h3>
+              <p class="service-card__text">Guidance on career paths and education planning.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="service-card reveal" data-card>
+              <div class="service-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <h3 class="service-card__title">University Selection</h3>
+              <p class="service-card__text">Helping students select best institutions.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="service-card reveal" data-card>
+              <div class="service-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-hand-holding-dollar"></i>
+              </div>
+              <h3 class="service-card__title">Scholarship Support</h3>
+              <p class="service-card__text">Assistance with financial aid.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="service-card reveal" data-card>
+              <div class="service-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-file-lines"></i>
+              </div>
+              <h3 class="service-card__title">Application Documentation</h3>
+              <p class="service-card__text">Support with application forms.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="service-card reveal" data-card>
+              <div class="service-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-passport"></i>
+              </div>
+              <h3 class="service-card__title">Visa Travel Guidance</h3>
+              <p class="service-card__text">Guidance on visas.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="service-card reveal" data-card>
+              <div class="service-card__icon" aria-hidden="true">
+                <i class="fa-solid fa-globe"></i>
+              </div>
+              <h3 class="service-card__title">Travel Pre Departure</h3>
+              <p class="service-card__text">Prepare students for travel.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stubs for navbar anchors -->
+    <section class="about-overseas-section" id="about" aria-label="About Overseas Education">
+      <div class="container">
+        <div class="about-overseas-shell reveal reveal--fade-in">
+          <div class="row align-items-stretch g-4">
+            <div class="col-lg-8">
+              <div>
+                <div class="about-kicker">About Overseas Education</div>
+                <h2 class="about-title">About Overseas Education</h2>
+                <div class="about-subtitle">Empowering Youth for Global Opportunities</div>
+
+                <p class="about-paragraph">
+                  At Kreative Actions &amp; Sustainable Initiatives (KASI), we believe that education has the power to transform lives and open doors to global opportunities.
+                  Our overseas education initiative focuses on creating awareness about global study opportunities, scholarships, admission processes, and career pathways.
+                </p>
+
+                <div class="row g-3 align-items-stretch">
+                  <div class="col-md-6">
+                    <div class="about-feature-card about-feature-card--vision">
+                      <div class="about-feature-card__icon" aria-hidden="true">
+                        <i class="fa-solid fa-globe"></i>
+                      </div>
+                      <div class="about-feature-card__title">Our Vision</div>
+                      <p class="about-feature-card__text">
+                        To create a generation of globally educated youth who can contribute to sustainable development and community growth through international exposure and knowledge.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="about-feature-card about-feature-card--mission">
+                      <div class="about-feature-card__icon" aria-hidden="true">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                      </div>
+                      <div class="about-feature-card__title">Our Mission</div>
+                      <ul class="about-mission-list">
+                        <li>Provide awareness about international universities and courses</li>
+                        <li>Guide students on scholarships and financial planning</li>
+                        <li>Support admission applications and documentation</li>
+                        <li>Provide career counseling and mentorship</li>
+                        <li>Build confidence through skill development programs</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="about-goal-text">
+                  Our goal is not just to help students go abroad, but to prepare them to succeed globally and bring knowledge back to strengthen their communities.
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="about-image-column">
+                <div class="about-image-card">
+                  <img
+                    src="./wwwroot/assets/images/dream.png"
+                    alt="International students smiling with university background"
+                    loading="lazy"
+                  />
+                </div>
+
+                <div class="about-image-actions">
+                  <a href="#contact" class="about-btn about-btn--primary">Apply for Scholarship</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="partners-section" id="partners" aria-label="Our Global Education Partners">
+      <div class="partners-section__bg" aria-hidden="true"></div>
+      <div class="container">
+        <header class="partners-header">
+          <h2 class="partners-header__title">Our Global Education Partners</h2>
+          <p class="partners-header__subtitle">Connecting students to world class universities in top study destinations.</p>
+        </header>
+
+        <!-- Section 1: Country cards carousel -->
+        <div class="partners-carousel" id="partnersCarousel">
+          <div class="partners-carousel__inner" id="partnersCarouselInner">
+            <!-- Card 1: Canada -->
+            <div class="partners-carousel__slide">
+              <div class="partners-country-card partners-country-card--canada">
+                <div class="partners-country-card__img-wrap">
+                  <img src="./wwwroot/assets/images/coutycan.png" alt="Study in Canada - university campus" loading="lazy" />
+                  <img src="./wwwroot/assets/images/canada.png" alt="" class="partners-country-card__flag" aria-hidden="true" />
+                </div>
+                <div class="partners-country-card__body">
+                  <h3 class="partners-country-card__title">Study in <strong>Canada</strong></h3>
+                  <p class="partners-country-card__desc">Canada offers globally recognized education, strong career pathways, and excellent post-study work opportunities. With a welcoming multicultural environment and growing demand for skilled graduates, Canada remains one of the top destinations for international students.</p>
+                  <p class="partners-country-card__fields">Popular fields: IT &amp; AI • Engineering • Healthcare • Business Analytics</p>
+                  <ul class="partners-country-card__list">
+                    <li><i class="fa-solid fa-check"></i> Post study work permits</li>
+                    <li><i class="fa-solid fa-check"></i> PR opportunities</li>
+                    <li><i class="fa-solid fa-check"></i> Safe environment</li>
+                    <li><i class="fa-solid fa-check"></i> Strong job market</li>
+                  </ul>
+                  <a href="#" class="partners-country-card__btn partners-country-card__btn--canada">Explore Canada Universities</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2: UK -->
+            <div class="partners-carousel__slide">
+              <div class="partners-country-card partners-country-card--uk">
+                <div class="partners-country-card__img-wrap">
+                  <img src="./wwwroot/assets/images/countryuk.png" alt="Study in United Kingdom" loading="lazy" />
+                  <img src="./wwwroot/assets/images/uk.png" alt="" class="partners-country-card__flag" aria-hidden="true" />
+                </div>
+                <div class="partners-country-card__body">
+                  <h3 class="partners-country-card__title">Study in <strong>United Kingdom</strong></h3>
+                  <p class="partners-country-card__desc">The UK is known for its prestigious universities, research excellence, and strong industry connections. Students gain internationally respected degrees and access to global career opportunities.</p>
+                  <p class="partners-country-card__fields">Popular fields: Finance • Business Management • Data Science • Law</p>
+                  <ul class="partners-country-card__list">
+                    <li><i class="fa-solid fa-check"></i> Graduate Route visa</li>
+                    <li><i class="fa-solid fa-check"></i> Global degree recognition</li>
+                    <li><i class="fa-solid fa-check"></i> Shorter courses</li>
+                    <li><i class="fa-solid fa-check"></i> Career exposure</li>
+                  </ul>
+                  <a href="#" class="partners-country-card__btn partners-country-card__btn--uk">Explore UK Universities</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3: Coming Soon -->
+            <div class="partners-carousel__slide">
+              <div class="partners-coming-card">
+                <p class="partners-coming-card__overlay">More destinations coming soon</p>
+              </div>
+            </div>
+          </div>
+          <div class="partners-carousel__nav">
+            <button type="button" class="partners-carousel__btn" id="partnersCarouselPrev" aria-label="Previous slide"><i class="fa-solid fa-chevron-left"></i></button>
+            <button type="button" class="partners-carousel__btn" id="partnersCarouselNext" aria-label="Next slide"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+          <div class="partners-carousel__dots" id="partnersCarouselDots" aria-hidden="false"></div>
+        </div>
+
+        <!-- Section 2: Partner Universities -->
+        <div class="partners-universities">
+          <h3 class="partners-universities__title">Partner Universities</h3>
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="partners-uni-card">
+                <h4 class="partners-uni-card__heading">Canada Universities</h4>
+                <ul>
+                  <li><i class="fa-solid fa-graduation-cap"></i> University of Toronto</li>
+                  <li><i class="fa-solid fa-graduation-cap"></i> University of British Columbia</li>
+                  <li><i class="fa-solid fa-graduation-cap"></i> McMaster University</li>
+                  <li><i class="fa-solid fa-graduation-cap"></i> University of Alberta</li>
+                  <li><i class="fa-solid fa-graduation-cap"></i> York University</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="partners-uni-card partners-uni-card--uk">
+                <h4 class="partners-uni-card__heading">UK Universities</h4>
+                <ul>
+                  <li><i class="fa-solid fa-graduation-cap"></i> University of Manchester</li>
+                  <li><i class="fa-solid fa-graduation-cap"></i> University of Birmingham</li>
+                  <li><i class="fa-solid fa-graduation-cap"></i> University of Glasgow</li>
+                  <li><i class="fa-solid fa-graduation-cap"></i> Coventry University</li>
+                  <li><i class="fa-solid fa-graduation-cap"></i> University of Leeds</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Impact (Premium) -->
+    <section class="impact-section" id="impact" aria-label="Impact">
+      <div class="container">
+        <div class="impact-header text-center reveal reveal--fade-in">
+          <h2 class="impact-title">Impact</h2>
+          <p class="impact-subtitle">Measuring learning outcomes and sustainable pathways.</p>
+        </div>
+
+        <!-- 1) Learning Outcomes -->
+        <div class="row g-4 align-items-stretch mt-3">
+          <div class="col-lg-6">
+            <div class="impact-glass-card reveal reveal--fade-up impact-glass-card--green h-100">
+              <h3 class="impact-card-title">Learning Outcomes</h3>
+              <p class="impact-card-text">
+                Students supported by KASI develop essential skills needed for global education and career success.
+              </p>
+
+              <ul class="impact-checklist">
+                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Global education awareness</li>
+                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Career planning skills</li>
+                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Application readiness</li>
+                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Confidence for international environments</li>
+                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Professional development skills</li>
+                <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Financial planning awareness</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="impact-image-card reveal reveal--fade-up">
+              <img
+                src="./wwwroot/assets/images/imp.png"
+                alt="Students learning with guidance and mentorship"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- 2) Sustainable Career Pathways -->
+
+        <!-- 3) Student Success Stories -->
+        <div class="impact-stories mt-5">
+          <div class="impact-stories-header reveal reveal--fade-in text-center">
+            <h3 class="impact-stories-title">Student Success Stories</h3>
+          </div>
+
+          <div class="impact-stories-carousel reveal reveal--fade-up" id="impactStoriesCarousel" data-carousel>
+            <button
+              type="button"
+              class="impact-stories-arrow impact-stories-arrow--prev"
+              id="impactStoriesPrev"
+              aria-label="Previous stories"
+            >
+              <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+            </button>
+
+            <div class="impact-stories-carousel__viewport">
+              <div class="impact-stories-carousel__track" id="impactStoriesTrack">
+                <div class="impact-story-slide">
+                  <div class="impact-story-card">
+                    <div class="impact-story-quote" aria-hidden="true"><i class="fa-solid fa-quote-left"></i></div>
+                    <div class="impact-story-person">
+                      <img class="impact-story-photo" src="./wwwroot/assets/images/overseastudents.png" alt="Student photo" loading="lazy" />
+                      <div>
+                        <div class="impact-story-name">Aisha Khan</div>
+                        <div class="impact-story-country">Studying in Canada</div>
+                      </div>
+                    </div>
+                    <p class="impact-story-testimonial">
+                      “KASI helped me understand the admission process and scholarship options. Today I am pursuing my Master’s in Canada.”
+                    </p>
+                  </div>
+                </div>
+
+                <div class="impact-story-slide">
+                  <div class="impact-story-card">
+                    <div class="impact-story-quote" aria-hidden="true"><i class="fa-solid fa-quote-left"></i></div>
+                    <div class="impact-story-person">
+                      <img class="impact-story-photo" src="./wwwroot/assets/images/overseastudents.png" alt="Student photo" loading="lazy" />
+                      <div>
+                        <div class="impact-story-name">Rahul Sharma</div>
+                        <div class="impact-story-country">Studying in United Kingdom</div>
+                      </div>
+                    </div>
+                    <p class="impact-story-testimonial">
+                      “The guidance on applications and documentation made everything easier. I gained confidence and secured my UK admission.”
+                    </p>
+                  </div>
+                </div>
+
+                <div class="impact-story-slide">
+                  <div class="impact-story-card">
+                    <div class="impact-story-quote" aria-hidden="true"><i class="fa-solid fa-quote-left"></i></div>
+                    <div class="impact-story-person">
+                      <img class="impact-story-photo" src="./wwwroot/assets/images/overseastudents.png" alt="Student photo" loading="lazy" />
+                      <div>
+                        <div class="impact-story-name">Mariam Ali</div>
+                        <div class="impact-story-country">Studying in Canada</div>
+                      </div>
+                    </div>
+                    <p class="impact-story-testimonial">
+                      “Career counseling and mentorship helped me choose the right program. My confidence grew, and I prepared effectively for exams.”
+                    </p>
+                  </div>
+                </div>
+
+                <div class="impact-story-slide">
+                  <div class="impact-story-card">
+                    <div class="impact-story-quote" aria-hidden="true"><i class="fa-solid fa-quote-left"></i></div>
+                    <div class="impact-story-person">
+                      <img class="impact-story-photo" src="./wwwroot/assets/images/overseastudents.png" alt="Student photo" loading="lazy" />
+                      <div>
+                        <div class="impact-story-name">Tomás Ferreira</div>
+                        <div class="impact-story-country">Studying in United Kingdom</div>
+                      </div>
+                    </div>
+                    <p class="impact-story-testimonial">
+                      “I learned how to plan finances and timelines. With KASI support, my application was complete and my future feels clear.”
+                    </p>
+                  </div>
+                </div>
+
+                <div class="impact-story-slide">
+                  <div class="impact-story-card">
+                    <div class="impact-story-quote" aria-hidden="true"><i class="fa-solid fa-quote-left"></i></div>
+                    <div class="impact-story-person">
+                      <img class="impact-story-photo" src="./wwwroot/assets/images/overseastudents.png" alt="Student photo" loading="lazy" />
+                      <div>
+                        <div class="impact-story-name">Nina Verma</div>
+                        <div class="impact-story-country">Studying in Canada</div>
+                      </div>
+                    </div>
+                    <p class="impact-story-testimonial">
+                      “The workshops and guidance helped me build a stronger profile. I feel ready for international learning and professional growth.”
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="impact-stories-arrow impact-stories-arrow--next"
+              id="impactStoriesNext"
+              aria-label="Next stories"
+            >
+              <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <div class="impact-stories-dots" id="impactStoriesDots" aria-label="Carousel pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      (function () {
+        'use strict';
+
+        const track = document.getElementById('impactStoriesTrack');
+        const dotsEl = document.getElementById('impactStoriesDots');
+        const prevBtn = document.getElementById('impactStoriesPrev');
+        const nextBtn = document.getElementById('impactStoriesNext');
+
+        if (!track) return;
+
+        const slides = Array.from(track.children);
+
+        const getPerView = () => {
+          if (window.innerWidth >= 1200) return 3;
+          if (window.innerWidth >= 768) return 2;
+          return 1;
+        };
+
+        let perView = getPerView();
+        let index = 0;
+        let timer = null;
+
+        const renderDotsAndClamp = () => {
+          perView = getPerView();
+          const maxIndex = Math.max(0, slides.length - perView);
+          if (index > maxIndex) index = 0;
+
+          const positions = maxIndex + 1;
+          if (dotsEl) {
+            dotsEl.innerHTML = '';
+            for (let i = 0; i < positions; i++) {
+              const dot = document.createElement('button');
+              dot.type = 'button';
+              dot.className = 'impact-stories-dot' + (i === index ? ' is-active' : '');
+              dot.setAttribute('aria-label', 'Go to story ' + (i + 1));
+              dot.addEventListener('click', function () {
+                index = i;
+                render();
+                restartAuto();
+              });
+              dotsEl.appendChild(dot);
+            }
+          }
+
+          return { maxIndex, positions };
+        };
+
+        const render = () => {
+          const { maxIndex } = renderDotsAndClamp();
+          const step = 100 / perView;
+          track.style.transform = 'translateX(-' + index * step + '%)';
+          // Keep arrows usable when there are no overflow slides
+          if (prevBtn && nextBtn) {
+            prevBtn.disabled = slides.length <= perView;
+            nextBtn.disabled = slides.length <= perView;
+          }
+        };
+
+        const restartAuto = () => {
+          if (timer) window.clearInterval(timer);
+          if (!dotsEl) return;
+          timer = window.setInterval(function () {
+            const { maxIndex } = renderDotsAndClamp();
+            if (maxIndex <= 0) return;
+            index = index >= maxIndex ? 0 : index + 1;
+            render();
+          }, 4000);
+        };
+
+        if (prevBtn) {
+          prevBtn.addEventListener('click', function () {
+            const { maxIndex } = renderDotsAndClamp();
+            index = index <= 0 ? maxIndex : index - 1;
+            render();
+            restartAuto();
+          });
+        }
+
+        if (nextBtn) {
+          nextBtn.addEventListener('click', function () {
+            const { maxIndex } = renderDotsAndClamp();
+            index = index >= maxIndex ? 0 : index + 1;
+            render();
+            restartAuto();
+          });
+        }
+
+        window.addEventListener(
+          'resize',
+          function () {
+            render();
+            restartAuto();
+          },
+          { passive: true }
+        );
+
+        render();
+        restartAuto();
+      })();
+    </script>
+
+    <section class="support-process-section" id="reports" aria-label="Study Abroad Support Process">
+      <div class="container support-process-shell">
+        <div class="row align-items-start g-4">
+          <!-- Left: services -->
+          <div class="col-lg-7">
+            <div class="support-process-head reveal reveal--fade-up">
+              <div class="support-kicker">Support Services</div>
+              <h2 class="support-title">Complete Study Abroad Support</h2>
+              <div class="support-subtitle">
+                We guide students through every step from counselling to visa approval.
+              </div>
+            </div>
+
+            <div class="row support-services-grid g-3">
+              <div class="col-12 col-md-6">
+                <div class="support-service-card reveal reveal--fade-up" data-service-card>
+                  <div class="support-service-card__icon"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i></div>
+                  <div class="support-service-card__title">Education Counselling</div>
+                  <i class="fa-solid fa-arrow-right support-service-card__arrow" aria-hidden="true"></i>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <div class="support-service-card reveal reveal--fade-up" data-service-card>
+                  <div class="support-service-card__icon"><i class="fa-solid fa-book-open" aria-hidden="true"></i></div>
+                  <div class="support-service-card__title">Course Selection</div>
+                  <i class="fa-solid fa-arrow-right support-service-card__arrow" aria-hidden="true"></i>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <div class="support-service-card reveal reveal--fade-up" data-service-card>
+                  <div class="support-service-card__icon"><i class="fa-solid fa-landmark" aria-hidden="true"></i></div>
+                  <div class="support-service-card__title">Financial Planning</div>
+                  <i class="fa-solid fa-arrow-right support-service-card__arrow" aria-hidden="true"></i>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <div class="support-service-card reveal reveal--fade-up" data-service-card>
+                  <div class="support-service-card__icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></div>
+                  <div class="support-service-card__title">Profile Shortlisting</div>
+                  <i class="fa-solid fa-arrow-right support-service-card__arrow" aria-hidden="true"></i>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <div class="support-service-card reveal reveal--fade-up" data-service-card>
+                  <div class="support-service-card__icon"><i class="fa-solid fa-earth-americas" aria-hidden="true"></i></div>
+                  <div class="support-service-card__title">Country Guidance</div>
+                  <i class="fa-solid fa-arrow-right support-service-card__arrow" aria-hidden="true"></i>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <div class="support-service-card reveal reveal--fade-up" data-service-card>
+                  <div class="support-service-card__icon"><i class="fa-solid fa-file-signature" aria-hidden="true"></i></div>
+                  <div class="support-service-card__title">Admission Support</div>
+                  <i class="fa-solid fa-arrow-right support-service-card__arrow" aria-hidden="true"></i>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <div class="support-service-card reveal reveal--fade-up" data-service-card>
+                  <div class="support-service-card__icon"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i></div>
+                  <div class="support-service-card__title">Interview Preparation</div>
+                  <i class="fa-solid fa-arrow-right support-service-card__arrow" aria-hidden="true"></i>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <div class="support-service-card reveal reveal--fade-up" data-service-card>
+                  <div class="support-service-card__icon"><i class="fa-solid fa-passport" aria-hidden="true"></i></div>
+                  <div class="support-service-card__title">Visa Processing</div>
+                  <i class="fa-solid fa-arrow-right support-service-card__arrow" aria-hidden="true"></i>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <div class="support-service-card reveal reveal--fade-up" data-service-card>
+                  <div class="support-service-card__icon"><i class="fa-solid fa-plane-departure" aria-hidden="true"></i></div>
+                  <div class="support-service-card__title">Travel Assistance</div>
+                  <i class="fa-solid fa-arrow-right support-service-card__arrow" aria-hidden="true"></i>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <div class="support-service-card reveal reveal--fade-up" data-service-card>
+                  <div class="support-service-card__icon"><i class="fa-solid fa-house-chimney" aria-hidden="true"></i></div>
+                  <div class="support-service-card__title">Accommodation Support</div>
+                  <i class="fa-solid fa-arrow-right support-service-card__arrow" aria-hidden="true"></i>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <div class="support-service-card reveal reveal--fade-up" data-service-card>
+                  <div class="support-service-card__icon"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></div>
+                  <div class="support-service-card__title">Education Loan Support</div>
+                  <i class="fa-solid fa-arrow-right support-service-card__arrow" aria-hidden="true"></i>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <div class="support-service-card reveal reveal--fade-up" data-service-card>
+                  <div class="support-service-card__icon"><i class="fa-solid fa-shield-heart" aria-hidden="true"></i></div>
+                  <div class="support-service-card__title">Medical Insurance</div>
+                  <i class="fa-solid fa-arrow-right support-service-card__arrow" aria-hidden="true"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: workflow -->
+          <div class="col-lg-5">
+            <div class="support-workflow reveal reveal--fade-up">
+              <h3 class="support-workflow__title">How Your Journey Works</h3>
+
+              <div class="support-steps reveal reveal--fade-up">
+                <div class="support-step-card reveal reveal--fade-up">
+                  <div class="support-step-card__num">01</div>
+                  <div>
+                    <div class="support-step-card__title">Register / Contact</div>
+                    <p class="support-step-card__desc">Share your goals and details. We respond with next-step guidance.</p>
+                  </div>
+                </div>
+
+                <div class="support-step-card reveal reveal--fade-up">
+                  <div class="support-step-card__num">02</div>
+                  <div>
+                    <div class="support-step-card__title">Counselling Session</div>
+                    <p class="support-step-card__desc">We assess eligibility, preferences, and career alignment.</p>
+                  </div>
+                </div>
+
+                <div class="support-step-card reveal reveal--fade-up">
+                  <div class="support-step-card__num">03</div>
+                  <div>
+                    <div class="support-step-card__title">Document Review</div>
+                    <p class="support-step-card__desc">We help verify documents and plan timelines for approval.</p>
+                  </div>
+                </div>
+
+                <div class="support-step-card reveal reveal--fade-up">
+                  <div class="support-step-card__num">04</div>
+                  <div>
+                    <div class="support-step-card__title">University Application</div>
+                    <p class="support-step-card__desc">We support applications, SOPs, and submissions to targeted universities.</p>
+                  </div>
+                </div>
+
+                <div class="support-step-card reveal reveal--fade-up">
+                  <div class="support-step-card__num">05</div>
+                  <div>
+                    <div class="support-step-card__title">Offer Letter</div>
+                    <p class="support-step-card__desc">We review offers and guide you through the next preparation stage.</p>
+                  </div>
+                </div>
+
+                <div class="support-step-card reveal reveal--fade-up">
+                  <div class="support-step-card__num">06</div>
+                  <div>
+                    <div class="support-step-card__title">Visa &amp; Departure</div>
+                    <p class="support-step-card__desc">From visa processing to final travel guidance, we support end-to-end.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Us — Free counselling registration -->
+    <section class="contact-us-section" id="contact" aria-label="Contact Us">
+      <div class="container contact-us-shell">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-6">
+            <div class="contact-form-card" id="contactFormCard">
+              <h2 class="contact-form-title">Contact Us</h2>
+              <p class="contact-form-lead">Fill in your details for free counselling — our experts will contact you shortly.</p>
+
+              <form id="contactCounsellingForm" novalidate>
+                <input type="hidden" name="dial_code" value="+91" />
+                <div class="contact-form-grid">
+                  <div class="field" data-field-wrap="firstName">
+                    <input id="contactFirstName" name="first_name" type="text" placeholder=" " autocomplete="given-name" />
+                    <label for="contactFirstName">First Name*</label>
+                    <div class="field-error" data-error-for="firstName"></div>
+                  </div>
+
+                  <div class="field" data-field-wrap="lastName">
+                    <input id="contactLastName" name="last_name" type="text" placeholder=" " autocomplete="family-name" />
+                    <label for="contactLastName">Last Name*</label>
+                    <div class="field-error" data-error-for="lastName"></div>
+                  </div>
+
+                  <div class="field field--full" data-field-wrap="email">
+                    <input id="contactEmail" name="email" type="email" placeholder=" " autocomplete="email" />
+                    <label for="contactEmail">Email*</label>
+                    <div class="field-error" data-error-for="email"></div>
+                  </div>
+
+                  <div class="field has-value" data-field-wrap="dialCode">
+                    <input id="dialCodeDisplay" type="text" value="+91" disabled aria-label="Dial code (India)" />
+                    <label for="dialCodeDisplay">Dial code (+91)</label>
+                  </div>
+
+                  <div class="field" data-field-wrap="mobile">
+                    <input id="contactMobile" name="mobile" type="text" inputmode="numeric" placeholder=" " autocomplete="tel" maxlength="15" />
+                    <label for="contactMobile">Mobile*</label>
+                    <div class="field-error" data-error-for="mobile"></div>
+                  </div>
+
+                  <div class="field field--full" data-field-wrap="nearestOffice">
+                    <select id="nearestOffice" name="nearest_office" aria-label="Nearest office (state / UT capital)">
+                      <option value="" selected disabled>Select nearest office (capital)*</option>
+                            <option value="Agartala">Agartala</option>
+                            <option value="Aizawl">Aizawl</option>
+                            <option value="Amaravati">Amaravati</option>
+                            <option value="Bengaluru">Bengaluru</option>
+                            <option value="Bhopal">Bhopal</option>
+                            <option value="Bhubaneswar">Bhubaneswar</option>
+                            <option value="Chandigarh">Chandigarh</option>
+                            <option value="Chennai">Chennai</option>
+                            <option value="Daman">Daman</option>
+                            <option value="Dehradun">Dehradun</option>
+                            <option value="Dispur">Dispur</option>
+                            <option value="Gandhinagar">Gandhinagar</option>
+                            <option value="Gangtok">Gangtok</option>
+                            <option value="Hyderabad">Hyderabad</option>
+                            <option value="Imphal">Imphal</option>
+                            <option value="Itanagar">Itanagar</option>
+                            <option value="Jaipur">Jaipur</option>
+                            <option value="Jammu">Jammu</option>
+                            <option value="Kolkata">Kolkata</option>
+                            <option value="Kavaratti">Kavaratti</option>
+                            <option value="Kohima">Kohima</option>
+                            <option value="Leh">Leh</option>
+                            <option value="Lucknow">Lucknow</option>
+                            <option value="Mumbai">Mumbai</option>
+                            <option value="New Delhi">New Delhi</option>
+                            <option value="Panaji">Panaji</option>
+                            <option value="Patna">Patna</option>
+                            <option value="Port Blair">Port Blair</option>
+                            <option value="Puducherry">Puducherry</option>
+                            <option value="Raipur">Raipur</option>
+                            <option value="Ranchi">Ranchi</option>
+                            <option value="Shillong">Shillong</option>
+                            <option value="Shimla">Shimla</option>
+                            <option value="Silvassa">Silvassa</option>
+                            <option value="Srinagar">Srinagar</option>
+                            <option value="Thiruvananthapuram">Thiruvananthapuram</option>
+                    </select>
+                    <label for="nearestOffice">Nearest office*</label>
+                    <div class="field-error" data-error-for="nearestOffice"></div>
+                  </div>
+
+                  <div class="field field--full" data-field-wrap="countryPreference">
+                    <select id="countryPreference" name="country_preference" aria-label="Country preference">
+                      <option value="" selected disabled>Country preference*</option>
+                      <option value="Canada">Canada</option>
+                      <option value="Australia">Australia</option>
+                      <option value="UK">UK</option>
+                      <option value="Others">Others</option>
+                    </select>
+                    <label for="countryPreference">Country preference*</label>
+                    <div class="field-error" data-error-for="countryPreference"></div>
+                  </div>
+
+                  <div class="field field--full" data-field-wrap="courseInterested">
+                    <select name="course_interested" id="courseInterested" class="form-control form-select" aria-label="Courses Interested In*">
+                      <option value="0">Courses Interested In*</option>
+                      <option value="Agriculture, Forestry and Fishery">Agriculture, Forestry and Fishery</option>
+                      <option value="Architecture and Building">Architecture and Building</option>
+                      <option value="Arts">Arts</option>
+                      <option value="Commerce, Business and Administration">Commerce, Business and Administration</option>
+                      <option value="Computer Science and Information Technology">Computer Science and Information Technology</option>
+                      <option value="Education">Education</option>
+                      <option value="Engineering and Engineering Trades">Engineering and Engineering Trades</option>
+                      <option value="Environmental Science / Protection">Environmental Science / Protection</option>
+                      <option value="Health">Health</option>
+                      <option value="Humanities">Humanities</option>
+                      <option value="Journalism and Information">Journalism and Information</option>
+                      <option value="Law">Law</option>
+                      <option value="Life Science">Life Science</option>
+                      <option value="Manufacturing and Processing">Manufacturing and Processing</option>
+                      <option value="Mathematics and Statistics">Mathematics and Statistics</option>
+                      <option value="Personal Services">Personal Services</option>
+                      <option value="Physical Sciences">Physical Sciences</option>
+                      <option value="Security Services">Security Services</option>
+                      <option value="Social and Behavioural Sciences">Social and Behavioural Sciences</option>
+                      <option value="Social Services">Social Services</option>
+                      <option value="Test Prep - IELTS/PTE/GRE/GMAT/SAT/TOEFL">Test Prep - IELTS/PTE/GRE/GMAT/SAT/TOEFL</option>
+                      <option value="Transport Services">Transport Services</option>
+                      <option value="Veterinary">Veterinary</option>
+                    </select>
+                    <label for="courseInterested">Course details*</label>
+                    <div class="field-error" data-error-for="courseInterested"></div>
+                  </div>
+                </div>
+
+                <div class="contact-submit-wrap">
+                  <button type="submit" class="contact-submit-btn" id="contactSubmitBtn">
+                    Submit <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </form>
+
+              <div class="contact-success-card" id="contactSuccessCard" role="status" aria-live="polite">
+                <div class="contact-success-icon"><i class="fa-solid fa-circle-check" aria-hidden="true"></i></div>
+                <h3 class="contact-success-title">Thank you!</h3>
+                <p class="contact-success-text">Our counsellor will contact you soon.</p>
+                <a href="#home" class="contact-success-home" id="contactBackHome">Back to Home</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="contact-illus-card reveal reveal--fade-up">
+              <div class="contact-illus-shape--green" aria-hidden="true"></div>
+              <div class="contact-illus-shape--blue" aria-hidden="true"></div>
+              <div class="contact-illus-shape--orange" aria-hidden="true"></div>
+
+              <div class="contact-illus-media">
+                <img src="./wwwroot/assets/images/overseastudents.png" alt="Students learning together with guidance" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      (function () {
+        'use strict';
+
+        const form = document.getElementById('contactCounsellingForm');
+        if (!form) return;
+
+        const successCard = document.getElementById('contactSuccessCard');
+
+        const els = {
+          firstName: document.getElementById('contactFirstName'),
+          lastName: document.getElementById('contactLastName'),
+          email: document.getElementById('contactEmail'),
+          mobile: document.getElementById('contactMobile'),
+          nearestOffice: document.getElementById('nearestOffice'),
+          countryPreference: document.getElementById('countryPreference'),
+          courseInterested: document.getElementById('courseInterested')
+        };
+
+        const fieldError = (name) => form.querySelector('[data-error-for="' + name + '"]');
+
+        const setError = (name, msg) => {
+          const el = fieldError(name);
+          if (el) el.textContent = msg || '';
+        };
+
+        const nameRegex = /^[A-Za-z]+([\s\-'][A-Za-z]+)*$/;
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        const toggleHasValue = (wrap, has) => {
+          if (wrap) wrap.classList.toggle('has-value', !!has);
+        };
+
+        const validate = () => {
+          let ok = true;
+          const first = (els.firstName && els.firstName.value.trim()) || '';
+          const last = (els.lastName && els.lastName.value.trim()) || '';
+          const email = (els.email && els.email.value.trim()) || '';
+          const mobile = (els.mobile && els.mobile.value.trim()) || '';
+
+          if (!first || !nameRegex.test(first)) {
+            setError('firstName', !first ? 'First name is required.' : 'Use letters only.');
+            ok = false;
+          } else setError('firstName', '');
+
+          if (!last || !nameRegex.test(last)) {
+            setError('lastName', !last ? 'Last name is required.' : 'Use letters only.');
+            ok = false;
+          } else setError('lastName', '');
+
+          if (!email || !emailRegex.test(email)) {
+            setError('email', !email ? 'Email is required.' : 'Enter a valid email address.');
+            ok = false;
+          } else setError('email', '');
+
+          const digits = mobile.replace(/\D/g, '');
+          if (!digits || digits.length < 10 || digits.length > 10 || !/^[6-9]/.test(digits)) {
+            setError('mobile', 'Enter a valid 10-digit Indian mobile number.');
+            ok = false;
+          } else setError('mobile', '');
+
+          if (!els.nearestOffice || !els.nearestOffice.value) {
+            setError('nearestOffice', 'Please select nearest office.');
+            ok = false;
+          } else setError('nearestOffice', '');
+
+          if (!els.countryPreference || !els.countryPreference.value) {
+            setError('countryPreference', 'Please select country preference.');
+            ok = false;
+          } else setError('countryPreference', '');
+
+          const courseVal = els.courseInterested ? els.courseInterested.value : '';
+          if (!courseVal || courseVal === '0') {
+            setError('courseInterested', 'Please select a course.');
+            ok = false;
+          } else setError('courseInterested', '');
+
+          return ok;
+        };
+
+        form.querySelectorAll('input, select').forEach((el) => {
+          const wrap = el.closest('[data-field-wrap]');
+          const update = () => {
+            const v = el.type === 'checkbox' || el.type === 'radio' ? el.checked : String(el.value || '').trim().length > 0;
+            const courseOk = el === els.courseInterested && el.value && el.value !== '0';
+            toggleHasValue(wrap, v || courseOk);
+          };
+          el.addEventListener('input', update, { passive: true });
+          el.addEventListener('change', update);
+          el.addEventListener('blur', update);
+          update();
+        });
+
+        if (els.courseInterested) {
+          els.courseInterested.addEventListener('change', () => {
+            const wrap = els.courseInterested.closest('[data-field-wrap]');
+            toggleHasValue(wrap, els.courseInterested.value && els.courseInterested.value !== '0');
+          });
+        }
+
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          if (!validate()) return;
+          form.style.display = 'none';
+          if (successCard) successCard.classList.add('is-visible');
+        });
+      })();
+    </script>
+
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="footer__wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,40 C360,80 720,0 1080,40 C1260,60 1380,60 1440,40 L1440,80 L0,80 Z"></path>
+      </svg>
+    </div>
+
+    <div class="footer__content">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 footer__brand">
+            <h3 class="footer__logo">Kreative Actions &amp; Sustainable Initiatives</h3>
+            <p class="footer__tagline">Empowering communities through education, rights, and livelihoods.</p>
+          </div>
+
+          <div class="col-lg-2 col-6 footer__links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Overseas Education</a></li>
+              <li><a href="#about">Rights</a></li>
+              <li><a href="#partners">Livelihoods</a></li>
+              <li><a href="#reports">Reports</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-6 footer__links">
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="#partners">Partners</a></li>
+              <li><a href="#impact">Impact</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4 footer__contact">
+            <h4>Contact</h4>
+            <p><i class="bi bi-envelope"></i> contact@kreativeactions.org</p>
+            <p><i class="bi bi-geo-alt"></i> Odisha, India</p>
+
+            <div class="footer__social">
+              <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p>© <span id="year"></span> Kreative Actions &amp; Sustainable Initiatives. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dependencies -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Page JS -->
+  <script src="./wwwroot/js/overseas.js"></script>
+</body>
+</html>
+

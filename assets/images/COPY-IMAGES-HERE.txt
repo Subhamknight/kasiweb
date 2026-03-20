@@ -1,0 +1,9 @@
+Place your images here (or in wwwroot/assets/images/ for MVC):
+
+1. overseas-bg.png  <- Plane/sky (Section 1 background)
+2. rights-bg.png    <- Legal scene (Section 2 background)
+3. livelihoods-bg.png <- Village landscape (Section 3 background)
+4. rights-illustration.png <- FRA/PESA/NEP illustration (Section 2 - replaces SVGs)
+5. livelihood-illustration.png <- Craft/pottery scene (Section 3)
+
+Copy rights-2b829676...png or ChatGPT rights image as rights-illustration.png

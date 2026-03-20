@@ -1,0 +1,260 @@
+@{
+    Layout = null;  /* Full-page layout - no _Layout wrapper */
+    ViewData["Title"] = "Kreative Actions & Sustainable Initiatives";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kreative Actions & Sustainable Initiatives - Overseas Education, Rights & Entitlements, Livelihoods">
+    <title>@ViewData["Title"]</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-grid.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/style.css">
+    <link rel="stylesheet" href="~/css/animations.css">
+</head>
+<body>
+    <div class="noise-overlay" aria-hidden="true"></div>
+    <div class="scroll-progress" role="progressbar">
+        <div class="scroll-progress__fill"></div>
+    </div>
+
+    <nav class="navbar" id="mainNavbar">
+        <div class="container-fluid">
+            <a class="navbar__logo" href="#home">
+                <img src="~/assets/images/Herologo.png" alt="Kreative Actions & Sustainable Initiatives" class="navbar__logo-img" />
+            </a>
+            <ul class="navbar__menu">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#partners" class="nav-link">Partners</a></li>
+                <li><a href="#impact" class="nav-link">Impact</a></li>
+                <li><a href="#reports" class="nav-link">Reports</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="navbar__toggler" id="navbarToggler" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <nav class="section-nav" id="sectionNav" aria-label="Section navigation">
+        <a href="#hero" class="section-nav__item" data-section="hero"><i class="bi bi-house"></i><span>Home</span></a>
+        <a href="#overseas" class="section-nav__item" data-section="overseas"><i class="bi bi-airplane"></i><span>Overseas</span></a>
+        <a href="#rights" class="section-nav__item" data-section="rights"><i class="bi bi-file-earmark-text"></i><span>Rights</span></a>
+        <a href="#livelihoods" class="section-nav__item" data-section="livelihoods"><i class="bi bi-tree"></i><span>Livelihood</span></a>
+    </nav>
+
+    <div class="cursor" id="cursor" aria-hidden="true">
+        <div class="cursor__inner"></div>
+        <div class="cursor__outer"></div>
+    </div>
+
+    <div class="scroll-indicator" id="scrollIndicator">
+        <span>Scroll</span>
+        <div class="scroll-indicator__line"></div>
+    </div>
+
+    <main class="smooth-scroll-wrapper" id="smoothWrapper">
+        <!-- Hero Banner 100vh - above Overseas Education -->
+        <section class="hero-banner" id="hero" data-section="hero">
+            <div class="hero-banner__bg" style="background-image: url('@Url.Content("~/root-assets/images/fra.png")');"></div>
+            <div class="hero-banner__overlay"></div>
+            <div class="hero-banner__inner">
+                <!-- Logo 1: circular collage - far left -->
+                <div class="hero-banner__zone hero-banner__zone--left">
+                    <img src="@Url.Content("~/assets/images/ChatGPT Image Mar 16, 2026, 08_08_25 AM.png")" alt="Kreative Actions initiatives" class="hero-banner__collage-img" />
+                </div>
+                <!-- Logo 2: main logo - center-right -->
+                <div class="hero-banner__zone hero-banner__zone--right">
+                    <img src="~/assets/images/Herologo.png" alt="Kreative Actions & Sustainable Initiatives" class="hero-banner__logo" />
+                </div>
+                <!-- Description and buttons -->
+                <div class="hero-banner__zone hero-banner__zone--center">
+                    <p class="hero-banner__tagline">Transforming lives across Odisha through community-led development, education, and sustainable livelihood programs. Empowering communities to build resilient futures.</p>
+                    <div class="hero-banner__cta">
+                        <a href="#" class="btn btn--magnetic btn--accent">Donate Now <i class="bi bi-arrow-right"></i></a>
+                        <a href="#overseas" class="btn btn--magnetic btn--primary">Explore Programmes <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--overseas" id="overseas" data-section="overseas">
+            <div class="section__bg" id="particlesBg"></div>
+            <div class="section__gradient section__gradient--sky"></div>
+            <div class="section__map-wrap">
+                <img src="~/assets/svg/world-map.svg" alt="" class="section__map" aria-hidden="true">
+            </div>
+            <div class="section__plane-wrap" aria-hidden="true">
+                <img src="~/assets/svg/plane.svg" alt="" class="section__plane">
+            </div>
+            <!-- Students image in red-mark area (far right) - no white overlay -->
+            <div class="overseas-students-wrap" data-animate="illustration">
+                <img src="~/assets/images/overseastudents.png" alt="Overseas education students" class="overseas-students__img" loading="lazy" />
+            </div>
+            <div class="container h-100">
+                <div class="row align-items-center h-100">
+                    <div class="col-lg-8 section__content">
+                        <div class="overseas-section__logo-wrap">
+                            <img src="~/assets/images/Herologo.png" alt="Kreative Actions & Sustainable Initiatives" class="overseas-section__logo" data-animate="title" />
+                        </div>
+                        <h1 class="section__title" data-animate="title">Overseas Education</h1>
+                        <p class="section__subtitle" data-animate="subtitle">Kreative Actions & Sustainable Initiatives (KASI) empowers students to access global education opportunities through trusted university partnerships in the UK, Canada, and Singapore. We provide guidance on admissions, scholarships, and study pathways to help students build successful international careers.</p>
+                        <div class="university-logos" data-animate="logos">
+                            <div class="university-logos__grid">
+                                <div class="university-logo"><img src="~/assets/images/canada.png" alt="Canada university partner" loading="lazy"></div>
+                                <div class="university-logo"><img src="~/assets/images/uk.png" alt="UK university partner" loading="lazy"></div>
+                                <div class="university-logo"><img src="~/assets/images/singapore.png" alt="Singapore university partner" loading="lazy"></div>
+                            </div>
+                        </div>
+                        <div class="section__cta" data-animate="cta">
+                            <a href="/overseas-study.html" class="btn btn--magnetic btn--primary">Learn More <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="floating-blob blob-1"></div>
+            <div class="floating-blob blob-2"></div>
+        </section>
+
+        <div class="wave-separator wave-separator--1">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path class="wave-path" d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,90 1440,60 L1440,120 L0,120 Z"></path></svg>
+        </div>
+
+        <section class="section section--rights" id="rights" data-section="rights">
+            <div class="section__gradient section__gradient--light"></div>
+            <div class="coming-soon-overlay" aria-hidden="true">
+                <div class="coming-soon-overlay__content">
+                    <span class="coming-soon-overlay__badge">Coming Soon</span>
+                    <p class="coming-soon-overlay__text">We're preparing something meaningful here.</p>
+                </div>
+            </div>
+            <div class="container h-100">
+                <div class="row align-items-center h-100">
+                    <div class="col-lg-6 section__content">
+                        <h2 class="section__title" data-animate="title">Rights & Entitlements</h2>
+                        <p class="section__lead" data-animate="lead">Advocating for constitutional and legal rights</p>
+                        <ul class="rights-list" data-animate="list">
+                            <li class="rights-list__item"><i class="bi bi-check2-circle"></i><span>FRA - Forest Rights Act</span></li>
+                            <li class="rights-list__item"><i class="bi bi-check2-circle"></i><span>PESA - Panchayat Extension to Scheduled Areas</span></li>
+                            <li class="rights-list__item"><i class="bi bi-check2-circle"></i><span>NEP - National Education Policy</span></li>
+                        </ul>
+                        <div class="section__cta" data-animate="cta">
+                            <a href="#" class="btn btn--magnetic btn--secondary">Explore Rights</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 section__illustration" data-animate="illustration">
+                        <div class="rights-illustration">
+                            <img src="~/assets/images/rights-illustration.png" alt="Rights & Entitlements - FRA, PESA, NEP" class="rights-illustration__img" onerror="this.onerror=null; this.src='~/assets/images/rights-illustration.png'">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="floating-blob blob-3"></div>
+        </section>
+
+        <div class="wave-separator wave-separator--2">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path class="wave-path" d="M0,60 C360,0 720,120 1080,60 C1260,30 1380,30 1440,60 L1440,120 L0,120 Z"></path></svg>
+        </div>
+
+        <section class="section section--livelihoods" id="livelihoods" data-section="livelihoods">
+            <div class="section__gradient section__gradient--nature"></div>
+            <div class="coming-soon-overlay" aria-hidden="true">
+                <div class="coming-soon-overlay__content">
+                    <span class="coming-soon-overlay__badge">Coming Soon</span>
+                    <p class="coming-soon-overlay__text">We're preparing something meaningful here.</p>
+                </div>
+            </div>
+            <div class="container h-100">
+                <div class="row align-items-center h-100">
+                    <div class="col-lg-6 section__content order-lg-1 order-2">
+                        <h2 class="section__title" data-animate="title">Livelihoods</h2>
+                        <p class="section__lead" data-animate="lead">Sustainable rural development through traditional practices</p>
+                        <ul class="livelihood-list" data-animate="list">
+                            <li class="livelihood-list__item"><i class="bi bi-brush"></i><span>Art & Craft</span></li>
+                            <li class="livelihood-list__item"><i class="bi bi-geo-alt"></i><span>Ethnic Tourism</span></li>
+                            <li class="livelihood-list__item"><i class="bi bi-house-door"></i><span>Homestay</span></li>
+                            <li class="livelihood-list__item"><i class="bi bi-tree"></i><span>Forest Based Livelihood</span></li>
+                        </ul>
+                        <div class="section__cta" data-animate="cta">
+                            <a href="#" class="btn btn--magnetic btn--accent">Discover Livelihoods</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 section__illustration order-lg-2 order-1" data-animate="illustration">
+                        <div class="livelihood-illustration">
+                            <img src="~/assets/images/vilg.png" alt="Rural livelihood" class="livelihood-illustration__img" loading="lazy" onerror="this.src=''" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="floating-blob blob-4"></div>
+            <div class="floating-blob blob-5"></div>
+        </section>
+
+        <footer class="footer" id="footer">
+            <div class="footer__wave">
+                <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C360,80 720,0 1080,40 C1260,60 1380,60 1440,40 L1440,80 L0,80 Z"></path></svg>
+            </div>
+            <div class="footer__content">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-4 footer__brand">
+                            <h3 class="footer__logo">Kreative Actions & Sustainable Initiatives</h3>
+                            <p class="footer__tagline">Empowering communities through education, rights, and livelihoods.</p>
+                        </div>
+                        <div class="col-lg-2 col-6 footer__links">
+                            <h4>Quick Links</h4>
+                            <ul>
+                                <li><a href="#overseas">Overseas Education</a></li>
+                                <li><a href="#rights">Rights</a></li>
+                                <li><a href="#livelihoods">Livelihoods</a></li>
+                                <li><a href="#reports">Reports</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-2 col-6 footer__links">
+                            <h4>Connect</h4>
+                            <ul>
+                                <li><a href="#contact">Contact</a></li>
+                                <li><a href="#partners">Partners</a></li>
+                                <li><a href="#impact">Impact</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-4 footer__contact">
+                            <h4>Contact</h4>
+                            <p><i class="bi bi-envelope"></i> contact@kreativeactions.org</p>
+                            <p><i class="bi bi-geo-alt"></i> Odisha, India</p>
+                            <div class="footer__social">
+                                <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                                <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                                <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer__bottom">
+                        <p>©2024 Kreative Actions & Sustainable Initiatives. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.12/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="~/js/smoothScroll.js"></script>
+    <script src="~/js/cursor.js"></script>
+    <script src="~/js/gsapAnimations.js"></script>
+    <script src="~/js/main.js"></script>
+</body>
+</html>

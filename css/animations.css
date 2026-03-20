@@ -1,0 +1,59 @@
+/**
+ * Kreative Actions & Sustainable Initiatives
+ * Section reveal on scroll - GSAP handles animations
+ */
+
+/* Content visible by default; GSAP .from() sets initial state when animating */
+
+/* Clip-path reveal initial state */
+[data-reveal="clip"] {
+  clip-path: inset(0 100% 0 0);
+}
+
+[data-reveal="mask"] {
+  clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+}
+
+/* Parallax layers - GPU layer promotion */
+.parallax-layer {
+  will-change: transform;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+/* Button micro-interactions */
+.btn {
+  will-change: transform;
+}
+
+/* Navbar transition-ready */
+.navbar {
+  will-change: backdrop-filter;
+}
+
+/* Section nav hover scale */
+.section-nav__item {
+  will-change: transform;
+}
+
+/* Scroll progress - GSAP target */
+.scroll-progress__fill {
+  will-change: transform;
+}
+
+.cursor__inner,
+.cursor__outer {
+  will-change: transform;
+}
+
+/* Reduce motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .parallax-layer,
+  .btn,
+  .section-nav__item {
+    will-change: auto;
+  }
+  .scroll-indicator__line {
+    animation: none;
+  }
+}

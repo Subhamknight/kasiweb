@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.6">
+  <path d="M150,120 Q200,100 250,120 T350,110 T450,130 T550,115 T650,125 T750,110 T850,120" stroke="#2E6CF6"/>
+  <path d="M100,200 Q200,180 300,200 T500,190 T700,200 T900,195" stroke="#2E6CF6"/>
+  <path d="M80,280 Q180,260 280,280 T480,270 T680,280 T920,275" stroke="#2E6CF6"/>
+  <path d="M120,360 Q220,340 320,360 T520,350 T720,360 T880,355" stroke="#2E6CF6"/>
+  <path d="M200,80 L200,420" stroke="#2E6CF6"/>
+  <path d="M400,60 L400,440" stroke="#2E6CF6"/>
+  <path d="M600,70 L600,430" stroke="#2E6CF6"/>
+  <path d="M800,90 L800,410" stroke="#2E6CF6"/>
+  <!-- Simplified continents -->
+  <ellipse cx="250" cy="180" rx="80" ry="120" fill="none" stroke="#5BBF8A" stroke-width="1" opacity="0.4"/>
+  <ellipse cx="750" cy="200" rx="100" ry="140" fill="none" stroke="#5BBF8A" stroke-width="1" opacity="0.4"/>
+  <ellipse cx="500" cy="320" rx="120" ry="100" fill="none" stroke="#5BBF8A" stroke-width="1" opacity="0.4"/>
+</svg>
