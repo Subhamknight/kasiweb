@@ -617,17 +617,373 @@ body::before {
 @media (max-width: 991px) {
   .ngo-hero {
     height: auto;
-    min-height: 0;
-    padding: 96px 0 28px;
+    min-height: min(72vh, 620px);
+    padding: 88px 0 32px;
+    background-position: center center;
+  }
+
+  .ngo-hero::before {
+    background: linear-gradient(
+      180deg,
+      rgba(246, 239, 226, 0.94) 0%,
+      rgba(246, 239, 226, 0.82) 45%,
+      rgba(246, 239, 226, 0.55) 100%
+    );
   }
 
   .hero-right {
-    min-height: 340px;
+    min-height: 0;
+    display: none;
   }
 
   .hero-actions {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn-ngo {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /* Navbar: stack links + CTA in collapsed menu */
+  .ngo-navbar .navbar-collapse {
+    margin-top: 12px;
+    padding-bottom: 12px;
+    border-top: 1px solid rgba(16, 24, 40, 0.08);
+  }
+
+  .ngo-navbar .navbar-nav {
+    width: 100%;
+    align-items: stretch !important;
+    text-align: center;
+    gap: 0 !important;
+  }
+
+  .ngo-navbar .navbar-nav .nav-item {
+    width: 100%;
+  }
+
+  .ngo-navbar .nav-link {
+    margin: 0;
+    padding: 10px 12px;
+  }
+
+  .ngo-navbar .nav-link::after {
+    display: none;
+  }
+
+  body#overseasPage .nav-counselling-btn {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 6px;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.25;
+    font-size: 0.88rem;
+    padding: 12px 14px;
+  }
+
+  /* Footer: stack columns */
+  .footer__content {
+    padding: 2.5rem 0 1.5rem;
+  }
+
+  .footer__brand,
+  .footer__links,
+  .footer__contact {
+    text-align: center;
+    margin-bottom: 1.75rem;
+  }
+
+  .footer__links ul {
+    padding: 0;
+  }
+
+  .footer__social {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .footer__bottom {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .ngo-navbar .navbar {
+    padding: 10px 0;
+  }
+
+  .brand-logo {
+    height: 36px;
+  }
+
+  .brand-text {
+    display: none;
+  }
+
+  .hero-title {
+    font-size: clamp(1.85rem, 7vw, 2.4rem);
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .ngo-counter__value {
+    font-size: 1.75rem;
+  }
+
+  .ngo-counter__label {
+    font-size: 0.88rem;
+  }
+
+  .section-title {
+    font-size: clamp(1.55rem, 6vw, 2rem);
+  }
+
+  .services {
+    padding: 48px 0 20px;
+  }
+
+  .wave-divider svg {
+    height: 64px;
+  }
+}
+
+@media (max-width: 380px) {
+  .btn-ngo {
+    padding: 11px 16px;
+    font-size: 0.92rem;
+  }
+}
+
+/* =========================
+   Large / ultrawide screens
+========================= */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1760px;
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+  .hero-left {
+    max-width: 620px;
+  }
+
+  .hero-subtitle {
+    max-width: 580px;
+    font-size: 1.12rem;
+  }
+
+  .ngo-hero {
+    min-height: 580px;
+    padding: 96px 0 38px;
+  }
+
+  .ngo-counters {
+    margin-top: -78px;
+  }
+
+  .services {
+    padding: 72px 0 30px;
+  }
+
+  .footer__content {
+    padding: 4.5rem 0 2.25rem;
+  }
+}
+
+@media (min-width: 1600px) {
+  .container {
+    max-width: 1920px;
+    padding-left: 36px;
+    padding-right: 36px;
+  }
+
+  .brand-text {
+    font-size: 1.05rem;
+  }
+
+  .brand-logo {
+    height: 46px;
+  }
+
+  .ngo-navbar .nav-link {
+    margin: 0 12px;
+    font-size: 1.02rem;
+  }
+
+  body#overseasPage .nav-counselling-btn {
+    padding: 11px 22px;
+    font-size: 0.95rem;
+  }
+
+  .hero-title {
+    font-size: clamp(2.6rem, 3.2vw, 4rem);
+  }
+
+  .hero-subtitle {
+    font-size: 1.15rem;
+    max-width: 640px;
+  }
+
+  .hero-left {
+    max-width: 680px;
+  }
+
+  .ngo-hero {
+    min-height: 620px;
+    padding: 100px 0 42px;
+  }
+
+  .ngo-counters__inner {
+    border-radius: 22px;
+  }
+
+  .ngo-counter__value {
+    font-size: 2.35rem;
+  }
+
+  .ngo-counter__label {
+    font-size: 1.02rem;
+  }
+
+  .ngo-counter {
+    padding: 20px 12px 18px;
+  }
+
+  .section-title {
+    font-size: clamp(2rem, 2.4vw, 2.85rem);
+  }
+
+  .section-lead {
+    max-width: 700px;
+  }
+
+  .service-card {
+    padding: 24px 22px;
+  }
+
+  .wave-divider svg {
+    height: 100px;
+  }
+
+  .footer__logo {
+    font-size: 1.32rem;
+  }
+}
+
+@media (min-width: 1920px) {
+  .container {
+    max-width: 2040px;
+    padding-left: 48px;
+    padding-right: 48px;
+  }
+
+  .ngo-hero {
+    height: 78vh;
+    min-height: 680px;
+    padding: 108px 0 48px;
+    background-position: center right;
+  }
+
+  .hero-title {
+    font-size: clamp(2.85rem, 2.8vw, 4.25rem);
+  }
+
+  .hero-subtitle {
+    font-size: 1.2rem;
+    max-width: 700px;
+  }
+
+  .hero-left {
+    max-width: 740px;
+  }
+
+  .btn-ngo {
+    padding: 14px 26px;
+    font-size: 1.02rem;
+  }
+
+  .ngo-counter__value {
+    font-size: 2.55rem;
+  }
+
+  .ngo-counter__label {
+    font-size: 1.05rem;
+  }
+
+  .ngo-counter__icon {
+    width: 56px;
+    height: 56px;
+    font-size: 1.22rem;
+  }
+
+  .wave-divider svg {
+    height: 108px;
+  }
+
+  .footer__content {
+    padding: 5rem 0 2.5rem;
+  }
+
+  .footer__links a,
+  .footer__contact p {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 2560px) {
+  .container {
+    max-width: 2280px;
+    padding-left: 64px;
+    padding-right: 64px;
+  }
+
+  .ngo-hero {
+    min-height: 720px;
+    padding: 120px 0 56px;
+  }
+
+  .hero-title {
+    font-size: clamp(3rem, 2.5vw, 4.75rem);
+  }
+
+  .hero-subtitle {
+    font-size: 1.28rem;
+    max-width: 760px;
+  }
+
+  .hero-left {
+    max-width: 800px;
+  }
+
+  .brand-logo {
+    height: 50px;
+  }
+
+  .brand-text {
+    font-size: 1.12rem;
+  }
+
+  .ngo-navbar .nav-link {
+    margin: 0 14px;
+  }
+
+  .ngo-counter__value {
+    font-size: 2.75rem;
+  }
+
+  .section-title {
+    font-size: clamp(2.2rem, 2.2vw, 3.1rem);
+  }
+
+  .wave-divider svg {
+    height: 120px;
   }
 }
 

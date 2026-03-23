@@ -444,11 +444,11 @@ body.cursor-active button {
 
 /* Left red mark area: defined box so collage sits inside it */
 .hero-banner__zone--left {
-  left: 8%;
+  left: 6%;
   top: 50%;
   transform: translateY(-50%);
-  width: 42%;
-  max-width: 420px;
+  width: 36%;
+  max-width: 400px;
   min-height: 320px;
   display: flex;
   align-items: center;
@@ -457,7 +457,7 @@ body.cursor-active button {
 
 .hero-banner__collage-img {
   width: 100%;
-  max-width: min(360px, 38vw);
+  max-width: min(340px, 34vw);
   height: auto;
   object-fit: contain;
   object-position: center;
@@ -489,11 +489,15 @@ body.cursor-active button {
 
 /* Description and buttons - center area, below the two logo zones */
 .hero-banner__zone--center {
-  left: 40%;
+  /* Horizontally centered so tagline clears the left collage on common laptop widths */
+  left: 50%;
   transform: translateX(-50%);
-  bottom: 20%;
-  top: 50%;
-  width: min(560px, 92vw);
+  bottom: 18%;
+  top: auto;
+  width: min(520px, calc(100vw - 2rem));
+  max-width: min(520px, calc(100vw - 7rem));
+  padding: 0 20px;
+  box-sizing: border-box;
   text-align: center;
 }
 
@@ -502,7 +506,9 @@ body.cursor-active button {
   line-height: 1.7;
   color: #334155;
   margin-bottom: 1.5rem;
+  margin-top: 0;
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.9);
+  text-wrap: balance;
 }
 
 .hero-banner__cta {
@@ -514,6 +520,22 @@ body.cursor-active button {
 
 .hero-banner__cta .btn {
   min-width: 180px;
+}
+
+/* Laptops / small desktop: nudge tagline right so it clears the collage */
+@media (min-width: 992px) and (max-width: 1600px) {
+  .hero-banner__zone--center {
+    left: 53%;
+    transform: translateX(-50%);
+  }
+
+  .hero-banner__zone--left {
+    max-width: min(360px, 38vw);
+  }
+
+  .hero-banner__collage-img {
+    max-width: min(300px, 32vw);
+  }
 }
 
 /* Mobile/small screens: vertical stack - collage, logo, text, buttons */
@@ -1277,5 +1299,226 @@ body.cursor-active button {
   
   .university-logos__grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Footer + misc: small screens */
+@media (max-width: 767px) {
+  .footer__content {
+    padding: 2.5rem 0 1.5rem;
+  }
+
+  .footer .row > [class*="col-"] {
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+
+  .footer__brand {
+    margin-bottom: 1.25rem;
+  }
+
+  .footer__social {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .scroll-indicator {
+    bottom: 16px;
+  }
+
+  .scroll-indicator__line {
+    height: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-nav {
+    left: 8px;
+    gap: 6px;
+  }
+
+  .section-nav__item {
+    width: 36px;
+    height: 36px;
+  }
+
+  .section-nav__item i {
+    font-size: 1.05rem;
+  }
+
+  .hero-banner__cta .btn {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+/* ===== Large / ultrawide screens ===== */
+@media (min-width: 1400px) {
+  :root {
+    --container-padding: 2.5rem;
+  }
+
+  .navbar .container-fluid {
+    max-width: 1600px;
+  }
+
+  .hero-banner {
+    padding: calc(var(--navbar-height) + 2.25rem) var(--container-padding) 2.25rem;
+  }
+
+  .hero-banner__collage-img {
+    max-width: min(400px, 36vw);
+  }
+
+  .hero-banner__logo {
+    max-width: min(360px, 26vw);
+  }
+
+  .hero-banner__zone--center {
+    width: min(620px, 42vw);
+  }
+
+  .hero-banner__tagline {
+    font-size: 1.15rem;
+  }
+
+  .section {
+    padding: calc(var(--navbar-height) + 2.25rem) var(--container-padding) 2.25rem;
+  }
+
+  .section__title {
+    font-size: clamp(2.6rem, 4vw, 4.25rem);
+  }
+
+  .section__subtitle,
+  .section__lead {
+    font-size: 1.3rem;
+  }
+
+  .overseas-section__logo {
+    max-width: 380px;
+  }
+
+  .footer__content {
+    padding: 4.5rem 0 2.25rem;
+  }
+}
+
+@media (min-width: 1600px) {
+  :root {
+    --container-padding: 3rem;
+  }
+
+  .navbar .container-fluid {
+    max-width: 1760px;
+  }
+
+  .navbar__menu {
+    gap: 2.5rem;
+  }
+
+  .hero-banner__zone--left {
+    max-width: 480px;
+  }
+
+  .hero-banner__collage-img {
+    max-width: min(440px, 34vw);
+  }
+
+  .hero-banner__logo {
+    max-width: min(400px, 24vw);
+  }
+
+  .section__title {
+    font-size: clamp(2.75rem, 3.6vw, 4.5rem);
+  }
+
+  .footer__logo {
+    font-size: 1.35rem;
+  }
+}
+
+@media (min-width: 1920px) {
+  :root {
+    --navbar-height: 88px;
+    --container-padding: 3.5rem;
+  }
+
+  .navbar .container-fluid {
+    max-width: 1920px;
+  }
+
+  .navbar__logo-img {
+    height: 48px;
+    max-width: 260px;
+  }
+
+  .hero-banner {
+    padding: calc(var(--navbar-height) + 2.5rem) var(--container-padding) 2.5rem;
+  }
+
+  .hero-banner__zone--center {
+    width: min(680px, 38vw);
+  }
+
+  .hero-banner__tagline {
+    font-size: 1.22rem;
+  }
+
+  .section {
+    padding: calc(var(--navbar-height) + 2.5rem) var(--container-padding) 2.5rem;
+  }
+
+  .section__title {
+    font-size: clamp(3rem, 3.2vw, 4.75rem);
+  }
+
+  .section__subtitle,
+  .section__lead {
+    font-size: 1.35rem;
+  }
+
+  .university-logos__grid {
+    gap: 1.25rem;
+  }
+
+  .footer__content {
+    padding: 5rem 0 2.5rem;
+  }
+}
+
+@media (min-width: 2560px) {
+  :root {
+    --container-padding: 4rem;
+  }
+
+  .navbar .container-fluid {
+    max-width: 2200px;
+  }
+
+  .section-nav {
+    left: 32px;
+    gap: 14px;
+  }
+
+  .section-nav__item {
+    width: 52px;
+    height: 52px;
+  }
+
+  .hero-banner__collage-img {
+    max-width: min(480px, 32vw);
+  }
+
+  .hero-banner__logo {
+    max-width: min(440px, 22vw);
+  }
+
+  .section {
+    padding: calc(var(--navbar-height) + 3rem) var(--container-padding) 3rem;
+  }
+
+  .footer__content {
+    padding: 5.5rem 0 3rem;
   }
 }
